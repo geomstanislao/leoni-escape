@@ -1,7 +1,7 @@
 # Stato del progetto (aggiornato al 7 dicembre 2026)
 
 ## Pubblicato
-- App: https://geomstanislao.github.io/leoni-escape/ (cache `leoni-escape-v15`). Versione su Claude: https://claude.ai/artifact/MgrysPKMaYqBpG9SUpRjHv
+- App: https://geomstanislao.github.io/leoni-escape/ (cache `leoni-escape-v16`, pubblicata il 7/12/2026). Versione su Claude: https://claude.ai/artifact/MgrysPKMaYqBpG9SUpRjHv
 - 13 puntate × 3 livelli = 39 versioni + Gara del mese:
   - Famiglia: ep1 Il cavallino d'oro (Este), ep2 Amici di Roma (Patavium), ep3 Fuga in laguna (452), ep4 Il primo Doge, ep5 Il furto di San Marco (828), ep6 Le navi dell'Arsenale (1574), ep7 Lo sposalizio del mare, ep8 In viaggio con Marco Polo, ep9 Lepanto (senza battaglia), ep10 L'ultimo Doge e Venezia oggi; speciali a1f/a2f/a3f.
   - Bambini (k) e Adulti (a) di tutte; speciali per adulti a1 Come si elegge un doge (1423), a2 Il ponte di Rialto, a3 La peste e il Redentore (titolo arancione «SPECIALE»).
@@ -17,6 +17,6 @@
 - Idee proposte e non fatte: suoni e musica, carte da stampare per ogni puntata, statistiche/medaglie, mappa della terraferma collegata a più puntate.
 
 ## Avvisi
-- 7/12/2026: `src/tv/overflow.js` ora aspetta i caratteri prima di misurare (prima rimpiccioliva a caso i disegni di 12 carte su main). La prossima pubblicazione porterà quelle 12 carte con il disegno pieno (deciso da Stanislao) e il pulsante «Classifica» del menu che mostra l'ultima gara uscita invece del mese corrente.
+- 7/12/2026: `src/tv/overflow.js` ora aspetta i caratteri prima di misurare (prima rimpiccioliva a caso i disegni di 12 carte su main). Pubblicato su main (v16) insieme al pulsante «Classifica» che mostra l'ultima gara uscita.
 - GitHub ha segnalato la chiave web Firebase: è pubblica per progetto (falso positivo); consigliato limitarla al dominio geomstanislao.github.io nella console Google Cloud.
 - La pagina pesa ~11 MB (tutte le carte SVG dentro index.html): se cresce ancora, valutare il caricamento a richiesta.
