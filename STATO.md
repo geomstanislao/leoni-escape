@@ -12,7 +12,7 @@
 - Guida «Schermo intero e TV» (Smart TV, Chromecast/Smart View/AirPlay, HDMI). Tastiera come al telefono.
 
 ## In pausa / da decidere
-- Attività programmata «Gara del mese – Leoni di Laguna» (il 26 di ogni mese alle 21:17): **in pausa dal 10/11/2026** per scelta di Stanislao; la gara di dicembre non è uscita. Riattivarla solo se lo chiede (il prompt dell'attività usa ancora i vecchi percorsi: da aggiornare con questo repo e l'agente leoni-gara).
+- Attività programmata «Gara del mese – Leoni di Laguna» (il 26 di ogni mese alle 21:17): **in pausa dal 10/11/2026** per scelta di Stanislao; la gara di dicembre non è uscita. Riattivarla solo se lo chiede. Il 7/12 il suo prompt è stato aggiornato per usare questo repo (tools/prepara.sh, agente leoni-gara, verifica e pubblica).
 - Grafica Adulti «alla Canaletto»: fatta una prova su 4 carte (cornice avorio/oro, caratteri Cormorant/EB Garamond). I file della prova non sono stati salvati: da rifare se Stanislao decide di procedere. Alternative discusse: immagini AI (ArtCraft, Pippit, Canva) con i numeri sovrapposti dal codice.
 - Idee proposte e non fatte: suoni e musica, carte da stampare per ogni puntata, statistiche/medaglie, mappa della terraferma collegata a più puntate.
 
