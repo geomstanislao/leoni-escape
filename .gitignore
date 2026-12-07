@@ -1,0 +1,17 @@
+# file generati da build e test
+src/pwa/
+src/tv/download/
+src/tv/leoni-escape-tv.html
+src/tv/game2.js
+src/tv/test_out.txt
+src/episodi/levels.json
+src/episodi/levels_paths.json
+src/episodi/ep*k_cards.json
+src/episodi/ep*a_cards.json
+src/episodi/a?k_cards.json
+src/episodi/a?f_cards.json
+*.png
+!src/riferimenti/**
+__pycache__/
+.main_worktree/
+node_modules/

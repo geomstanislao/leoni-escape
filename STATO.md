@@ -1,0 +1,21 @@
+# Stato del progetto (aggiornato al 7 dicembre 2026)
+
+## Pubblicato
+- App: https://geomstanislao.github.io/leoni-escape/ (cache `leoni-escape-v15`). Versione su Claude: https://claude.ai/artifact/MgrysPKMaYqBpG9SUpRjHv
+- 13 puntate × 3 livelli = 39 versioni + Gara del mese:
+  - Famiglia: ep1 Il cavallino d'oro (Este), ep2 Amici di Roma (Patavium), ep3 Fuga in laguna (452), ep4 Il primo Doge, ep5 Il furto di San Marco (828), ep6 Le navi dell'Arsenale (1574), ep7 Lo sposalizio del mare, ep8 In viaggio con Marco Polo, ep9 Lepanto (senza battaglia), ep10 L'ultimo Doge e Venezia oggi; speciali a1f/a2f/a3f.
+  - Bambini (k) e Adulti (a) di tutte; speciali per adulti a1 Come si elegge un doge (1423), a2 Il ponte di Rialto, a3 La peste e il Redentore (titolo arancione «SPECIALE»).
+  - Gara del mese: g2611 «I segreti di Murano» (novembre 2026). Classifica Firebase funzionante.
+- Colori dei livelli: Bambini verde, Famiglia oro, Adulti blu, Gara arancione.
+- Disegni «ricchi» (sfondi, luci, ombre) su tutte le carte.
+- 4 mappe storiche (Veneti antichi, laguna, Stato da Terra ~1500, Stato da Mar) nel menu «Mappe» e pulsante «Mappa» in partita col luogo lampeggiante; si sbloccano vincendo una puntata collegata.
+- Guida «Schermo intero e TV» (Smart TV, Chromecast/Smart View/AirPlay, HDMI). Tastiera come al telefono.
+
+## In pausa / da decidere
+- Attività programmata «Gara del mese – Leoni di Laguna» (il 26 di ogni mese alle 21:17): **in pausa dal 10/11/2026** per scelta di Stanislao; la gara di dicembre non è uscita. Riattivarla solo se lo chiede (il prompt dell'attività usa ancora i vecchi percorsi: da aggiornare con questo repo e l'agente leoni-gara).
+- Grafica Adulti «alla Canaletto»: fatta una prova su 4 carte (cornice avorio/oro, caratteri Cormorant/EB Garamond). I file della prova non sono stati salvati: da rifare se Stanislao decide di procedere. Alternative discusse: immagini AI (ArtCraft, Pippit, Canva) con i numeri sovrapposti dal codice.
+- Idee proposte e non fatte: suoni e musica, carte da stampare per ogni puntata, statistiche/medaglie, mappa della terraferma collegata a più puntate.
+
+## Avvisi
+- GitHub ha segnalato la chiave web Firebase: è pubblica per progetto (falso positivo); consigliato limitarla al dominio geomstanislao.github.io nella console Google Cloud.
+- La pagina pesa ~11 MB (tutte le carte SVG dentro index.html): se cresce ancora, valutare il caricamento a richiesta.
