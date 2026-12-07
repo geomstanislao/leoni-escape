@@ -17,6 +17,6 @@
 - Idee proposte e non fatte: suoni e musica, carte da stampare per ogni puntata, statistiche/medaglie, mappa della terraferma collegata a più puntate.
 
 ## Avvisi
-- 7/12/2026: `src/tv/overflow.js` ora aspetta i caratteri prima di misurare (prima rimpiccioliva a caso i disegni di 12 carte su main). La prossima pubblicazione porterà quelle 12 carte con il disegno pieno.
+- 7/12/2026: `src/tv/overflow.js` ora aspetta i caratteri prima di misurare (prima rimpiccioliva a caso i disegni di 12 carte su main). La prossima pubblicazione porterà quelle 12 carte con il disegno pieno (deciso da Stanislao) e il pulsante «Classifica» del menu che mostra l'ultima gara uscita invece del mese corrente.
 - GitHub ha segnalato la chiave web Firebase: è pubblica per progetto (falso positivo); consigliato limitarla al dominio geomstanislao.github.io nella console Google Cloud.
 - La pagina pesa ~11 MB (tutte le carte SVG dentro index.html): se cresce ancora, valutare il caricamento a richiesta.

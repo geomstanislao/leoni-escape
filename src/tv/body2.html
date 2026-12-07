@@ -490,6 +490,7 @@
       $('gNote').textContent=/permission/.test(m)?'Da questo dispositivo avete già inviato un punteggio per questo mese.':'Invio non riuscito: controllate la connessione e riprovate.';
     });
   }
+  function lastGara(){var c=curMonth(),m='';EPS.forEach(function(e){if(e.level==='g'&&e.month<=c&&e.month>m)m=e.month;});return m||c;}
   function showRank(month){
     $('rkTitle').textContent='Classifica di '+mname(month);$('rkList').innerHTML='';
     $('rkNote').textContent=DATA.firebase?'Caricamento…':'La classifica online non è ancora attiva.';
@@ -602,7 +603,7 @@
       case 'btnMap':var mm=epMap(E);if(mm){openMap(mm[0],mm[1]);show('ovMaps');}else{drawMaps();show('ovMaps');}break;
       case 'btnMapBack':drawMaps();break;
       case 'btnMapsClose':hide('ovMaps');break;
-      case 'btnRank':showRank(curMonth());break;
+      case 'btnRank':showRank(lastGara());break;
       case 'btnRank2':showRank(E.month);break;
       case 'btnRankClose':hide('ovRank');break;
       case 'btnSend':sendScore();break;
