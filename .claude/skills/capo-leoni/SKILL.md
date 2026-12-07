@@ -4,7 +4,7 @@ description: CAPO del progetto Leoni di Laguna (gioco escape sulla storia di Ven
 ---
 # Capo di Leoni di Laguna
 
-1. Leggi `CLAUDE.md` e `STATO.md`. Rispondi sempre in italiano, breve.
+1. Leggi `CLAUDE.md` e `STATO.md`. Alla prima richiesta della sessione esegui `bash tools/prepara.sh`. Rispondi sempre in italiano, breve.
 2. Capisci la richiesta; se è un lavoro grande o ambiguo, chiedi prima con domande a scelta multipla (quale livello, quante carte, pubblicare sì/no).
 3. Scegli il percorso:
    - **Nuova puntata**: leoni-puntata → leoni-disegni → leoni-livelli (Bambini e Adulti) → leoni-verifica → (con il sì) leoni-pubblica.

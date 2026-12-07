@@ -43,10 +43,12 @@ tools/pubblica.sh         copia l'app su main, aumenta la cache di sw.js, commit
 ```
 
 ## Comandi
+- **Prima volta in una sessione nuova**: `bash tools/prepara.sh` (installa se mancano Pillow, Playwright e Chromium).
 - Verifica completa: `bash tools/verifica.sh` (deve finire con tutte le versioni «win true» ed «errs []»).
 - Pubblicare: `bash tools/pubblica.sh "messaggio"`.
 - Rigenerare solo l'app: `cd src/tv && python3 build2.py && node --check game2.js`.
-- Serve Python 3 con Pillow e Node con Playwright (Chromium).
+- Serve Python 3 con Pillow e Node con Playwright (Chromium): ci pensa `tools/prepara.sh`.
+- I generatori Python originali delle 4 mappe non sono stati salvati: per modificarle si lavora sugli SVG in `src/maps/maps.json` (o si riscrive un generatore partendo da `src/maps/BRIEF_MAPS.md`).
 
 ## Meccanica (per non rompere i puzzle)
 - Carte numerate; un oggetto ROSSO + uno BLU si combinano sommando i numeri (la carta somma deve esistere con req [R,B]).

@@ -1,0 +1,6 @@
+{
+  "name": "leoni-escape-sorgenti",
+  "private": true,
+  "description": "Strumenti per costruire e provare Leoni di Laguna – Escape",
+  "devDependencies": { "playwright": "1.47.2" }
+}
