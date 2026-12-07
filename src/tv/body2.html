@@ -33,11 +33,9 @@
     <div class="menuhead">
       <h1>LEONI DI LAGUNA</h1>
       <div class="sub">ESCAPE · LE PUNTATE</div>
-      <div class="tabs"><button class="tab" id="tab_k" type="button">Bambini</button><button class="tab on" id="tab_f" type="button">Famiglia</button><button class="tab" id="tab_a" type="button">Adulti</button><button class="tab gara" id="tab_g" type="button">Gara del mese</button></div>
-      <p class="mlead" id="mlead_k" hidden>Tutte le puntate in versione corta e facile, per i più piccoli (6–9 anni): testi brevi e tanti aiuti sulle carte.</p>
-      <p class="mlead" id="mlead_f">Viaggiate nel tempo con Nico, Sofia, Toni e il leoncino Leo, e scoprite la storia vera dei Veneti e di Venezia. Ogni puntata dura 20–45 minuti.</p>
+      <div class="tabs"><button class="tab on" id="tab_a" type="button">Adulti</button><button class="tab gara" id="tab_g" type="button">Gara del mese</button></div>
       <p class="mlead" id="mlead_g" hidden>Ogni mese una puntata nuova per adulti, uguale per tutti. Conta solo la prima partita: 100 punti per ogni piuma rimasta, più un bonus per la velocità (fino a 600 punti se finite in fretta, zero dopo un'ora). Alla fine scrivete il vostro nome e guardate la classifica!</p>
-      <p class="mlead" id="mlead_a" hidden>Tutte le puntate con più storia vera e indizi meno espliciti, per ragazzi grandi e adulti.</p>
+      <p class="mlead" id="mlead_a">Viaggiate nel tempo con Nico, Sofia, Toni e il leoncino Leo, e scoprite la storia vera dei Veneti e di Venezia. Enigmi per ragazzi grandi e adulti: in ogni scheda trovate quanto è difficile la puntata e quanto dura.</p>
     </div>
     <div class="eplist" id="eplist"></div>
     <div class="row">
@@ -199,13 +197,13 @@
   var EPS = DATA.episodes;               /* [{id,title,place,intro,cards,obj,wrong,req,disc,keep,next,tess,final,hints,tessere}] */
   var EPI = {}; EPS.forEach(function(e,i){EPI[e.id]=i;});
   function grp(e){return EPS.filter(function(x){return x.level===e.level;});}
-  var LVN={k:'Bambini ',f:'Puntata ',a:'Adulti '};
+  var LVN={a:'Puntata '};
   var MESI=['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre'];
   function mname(m){var p=m.split('-');return MESI[+p[1]-1]+' '+p[0];}
   function curMonth(){var d=new Date();return d.getFullYear()+'-'+(d.getMonth()<9?'0':'')+(d.getMonth()+1);}
   function lab(e){return e.level==='g'?'Gara di '+mname(e.month):LVN[e.level]+(grp(e).indexOf(e)+1);}
   function nextOf(e){var g=grp(e),j=g.indexOf(e);return j<g.length-1?g[j+1]:null;}
-  var menuLevel='f';
+  var menuLevel='a';
   var KEY='leoni-escape-v2';
   var G=null, E=null, S=null, typed='', combineSel=null, lastFocus=null, epPick=null, restartArmed=false;
 
@@ -363,26 +361,27 @@
   }
 
   /* ---------- menu & diary ---------- */
+  function cxTxt(e,c){if(!e.cx)return '';var st='';for(var i=1;i<=5;i++)st+=i<=e.cx[0]?'★':'<span class="st0">★</span>';return '<span class="'+c+'" title="Complessità '+e.cx[0]+' su 5">Complessità '+st+' · circa '+e.cx[1]+' minuti</span>';}
   function medalOf(f){return f>=9?"Leoni d'oro":f>=6?"Leoni d'argento":"Leoni di bronzo";}
   function medalCls(f){return f>=9?'gold':f>=6?'silver':'bronze';}
   function drawMenu(){
     var h='';
     $('btnRank').hidden=menuLevel!=='g';
-    ['k','f','a','g'].forEach(function(l){$('tab_'+l).classList.toggle('on',menuLevel===l);$('mlead_'+l).hidden=menuLevel!==l;});
+    ['a','g'].forEach(function(l){$('tab_'+l).classList.toggle('on',menuLevel===l);$('mlead_'+l).hidden=menuLevel!==l;});
     EPS.forEach(function(e,i){
       if(e.level!==menuLevel)return;
       if(e.level==='g'&&e.month>curMonth())return;
       var st=G.eps[e.id],best=G.best[e.id];
       var tag=best!=null?'<span class="tag '+medalCls(best)+'">'+medalOf(best)+'</span>':(st&&st.started&&!st.won?'<span class="tag go">In corso</span>':'<span class="tag new">Da giocare</span>');
       var nt=Object.keys(e.tessere).length,got=Object.keys(e.tessere).filter(function(k){return G.tess[e.id+':'+k];}).length;
-      h+='<button type="button" class="epcard lv'+e.level+(/^a\d/.test(e.id)?' sp':'')+'" data-ep="'+e.id+'"><span class="epn">'+lab(e)+'</span><span class="ept">'+e.title+'</span><span class="epp">'+e.place+'</span><span class="epf">'+tag+'<span class="tcount">Tessere '+got+'/'+nt+'</span></span></button>';
+      h+='<button type="button" class="epcard lv'+e.level+(/^a\d/.test(e.id)?' sp':'')+'" data-ep="'+e.id+'"><span class="epn">'+lab(e)+'</span><span class="ept">'+e.title+'</span><span class="epp">'+e.place+'</span>'+cxTxt(e,'epx')+'<span class="epf">'+tag+'<span class="tcount">Tessere '+got+'/'+nt+'</span></span></button>';
     });
     $('eplist').innerHTML=h;
   }
   function openEp(id){
     epPick=id;var e=EPS[EPI[id]],st=G.eps[id];restartArmed=false;
     $('epNum').textContent=lab(e)+' di '+grp(e).length;
-    $('epTitle').textContent=e.title;$('epPlace').textContent=e.place;$('epIntro').textContent=e.intro;
+    $('epTitle').textContent=e.title;$('epPlace').innerHTML=e.place.replace(/[<&]/g,'')+(e.cx?'<br>'+cxTxt(e,'epx2'):'');$('epIntro').textContent=e.intro;
     var going=st&&st.started&&!st.won;
     $('epState').textContent=going?'Partita in corso: '+st.feathers+' piume, '+st.table.length+' carte sul tavolo.':(st&&st.won?'Completata con '+medalOf(G.best[id])+'. Potete rigiocarla quando volete.':'');
     $('btnPlay').textContent=going?'Continua la partita':'Gioca';
@@ -429,7 +428,7 @@
       var t=document.createElement('b');t.textContent=ok?m.title:'Mappa da scoprire';
       var p=document.createElement('span');
       if(ok)p.textContent=m.intro.slice(0,90)+'…';
-      else{var eps=EPS.filter(function(e){var x=epMap(e);return x&&x[0]===m.id&&e.level==='f';}).map(function(e){return e.title;});p.textContent='Completate '+(eps.length?'«'+eps.slice(0,2).join('» o «')+'»':'una puntata')+' per sbloccarla.';}
+      else{var eps=EPS.filter(function(e){var x=epMap(e);return x&&x[0]===m.id&&e.level==='a';}).map(function(e){return e.title;});p.textContent='Completate '+(eps.length?'«'+eps.slice(0,2).join('» o «')+'»':'una puntata')+' per sbloccarla.';}
       b.appendChild(t);b.appendChild(p);
       if(ok)b.addEventListener('click',function(){openMap(m.id,null);});
       box.appendChild(b);
@@ -596,7 +595,7 @@
         break;
       case 'btnEpClose':hide('ovEp');break;
       case 'btnNext':var nx=nextOf(E);if(nx){goMenu();openEp(nx.id);}break;
-      case 'tab_k':case 'tab_f':case 'tab_a':case 'tab_g':menuLevel=b.id.slice(4);drawMenu();break;
+      case 'tab_a':case 'tab_g':menuLevel=b.id.slice(4);drawMenu();break;
       case 'btnFs':case 'btnFs2':toggleFs();break;
       case 'btnTv':show('ovTv');break;
       case 'btnMaps':drawMaps();show('ovMaps');break;

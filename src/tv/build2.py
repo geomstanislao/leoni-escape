@@ -107,10 +107,17 @@ def apply(pid,p):
     return E
 lv=[apply(k,p) for k,p in LV.items()]
 eps10=['ep%d'%i for i in range(1,11)]; sp=['a1','a2','a3']
-order=[x+'k' for x in eps10+sp]+eps10+[x+'f' for x in sp]+[x+'a' for x in eps10]+sp
+order=[x+'a' for x in eps10]+sp  # solo versione Adulti (Bambini e Famiglia tolte il 7/12/2026)
 order=[x for x in order if x in BY or x in LV]+[e['id'] for e in base if e['level']=='g']
 ALL={e['id']:e for e in base+lv}
 eps=[ALL[k] for k in order if k in ALL]
+# grado di complessità (stelle 1-5) e durata stimata in minuti, calcolati da carte, combinazioni, carte sbagliate ed enigmi
+for _e in eps:
+    _c=[k for k in _e['cards'] if str(k).isdigit()]
+    _sc=len(_c)+3*sum(1 for v in _e['req'].values() if len(v)==2)+2*len(_e['wrong'])+3*sum(1 for k in _c if 'ENIGMA' in _e['cards'][k][:900])
+    _st=2 if _sc<26 else 3 if _sc<33 else 4 if _sc<46 else 5
+    _e['cx']=[_st,max(20,min(60,int(5*round((10+_sc*0.5)/5))))]
+
 pool=[];PI={};spool=[];SI={}
 def svgsplit(h):
     out=[];i=0

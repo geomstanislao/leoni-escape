@@ -2,7 +2,8 @@
 
 ## Pubblicato
 - App: https://geomstanislao.github.io/leoni-escape/ (cache `leoni-escape-v16`, pubblicata il 7/12/2026). Versione su Claude: https://claude.ai/artifact/MgrysPKMaYqBpG9SUpRjHv
-- 13 puntate × 3 livelli = 39 versioni + Gara del mese:
+- Dal 7/12/2026 (non ancora pubblicato): resta solo la versione Adulti (13 puntate) + Gara; Bambini e Famiglia tolte dall'app; le puntate Famiglia restano nei sorgenti solo come base delle Adulti. Ogni scheda mostra complessità (stelle, calcolate in build2.py) e minuti.
+- Fino a v16: 13 puntate × 3 livelli = 39 versioni + Gara del mese:
   - Famiglia: ep1 Il cavallino d'oro (Este), ep2 Amici di Roma (Patavium), ep3 Fuga in laguna (452), ep4 Il primo Doge, ep5 Il furto di San Marco (828), ep6 Le navi dell'Arsenale (1574), ep7 Lo sposalizio del mare, ep8 In viaggio con Marco Polo, ep9 Lepanto (senza battaglia), ep10 L'ultimo Doge e Venezia oggi; speciali a1f/a2f/a3f.
   - Bambini (k) e Adulti (a) di tutte; speciali per adulti a1 Come si elegge un doge (1423), a2 Il ponte di Rialto, a3 La peste e il Redentore (titolo arancione «SPECIALE»).
   - Gara del mese: g2611 «I segreti di Murano» (novembre 2026). Classifica Firebase funzionante.

@@ -57,38 +57,6 @@ def rewrap(src_html,n=None,typ=None,title=None,text=None,strip=False,H=None,keep
 # clone: new card numbers made from another card's art {new:(src, typ, title, strip, text)}
 P={}
 
-P['ep1k']=dict(base='ep1',level='k',title="Il cavallino d'oro",place="Este, quasi 3.000 anni fa",
- intro="Il gabbiano Becco ha rubato il cavallino d'oro della dea Reitia! Riportatelo sull'altare. Versione corta e facile, per i più piccoli.",
- drop=[14,20,26,46,52,53,56,58,61,64,68,71,72,74,76,81,84,86],
- text={
-  1:"Il cavallino d'oro della dea Reitia è sparito: l'ha preso Becco! Aiutate Leo a riportarlo sull'altare. Prendete le carte **2**, **3** e **4**.",
-  2:"Il santuario della dea Reitia. L'altare è vuoto! Cercate nel disegno i cerchietti dorati con un numero: sono le carte da prendere.",
-  3:"«Becco ha chiuso la mia cassa con due segni antichi. Dentro c'è la mappa del fiume! I segni sono disegnati sulla tavoletta del santuario.»",
-  5:"Sulla cassa ci sono due segni. Cercateli sulla tavoletta (carta 8): sotto ogni segno c'è un numero. Attenti: i Veneti leggevano da DESTRA a SINISTRA! Il numero che formate è la carta da prendere.",
-  9:"Becco è passato da un solo ramo del fiume. Quale? Contate le piume grigie su ogni ramo. Il numero alla fine del ramo giusto è la carta da prendere.",
-  19:"Leo annusa la piuma: «Becco ha perso TRE piume grigie sul ramo che ha preso. Le piume bianche non contano: sono degli aironi!»",
-  50:"Ecco il cavallino d'oro! Leo lo prende tra le zampe e vi riporta in volo al santuario. Prendete la carta **39**.",
-  39:"Sull'altare c'è scritto: PRIMA I CAVALLI DI BRONZO, POI I FUOCHI ACCESI. Guardate la carta 2: contate i cavallini, poi le torce accese. Il numero è la carta da prendere.",
-  43:"Il cavallino d'oro è tornato sull'altare! Bravissimi! Contate le vostre piume: 9-10 LEONI D'ORO · 6-8 LEONI D'ARGENTO · 1-5 LEONI DI BRONZO.",
- },
- rules=dict(next={50:[39]},req={39:[50]},keep={50:[2,50],46:None}),
- tess={1:'veneti',3:'reitia',8:'alfabeto',43:'museo'},
- tessere={
-  'veneti':("I Veneti antichi","Tanto tempo fa, qui vicino, viveva un popolo chiamato Veneti. Este era una delle loro città."),
-  'reitia':("La dea Reitia","I Veneti pregavano la dea Reitia e le portavano piccoli regali di bronzo, come cavallini."),
-  'alfabeto':("Scrivere al contrario","I Veneti avevano le loro lettere e spesso scrivevano da destra a sinistra."),
-  'museo':("Il museo di Este","A Este c'è un museo dove si vedono i cavallini e le tavolette dei Veneti antichi."),
- },
- hints=[
-  dict(done=[5,8],t="All'inizio",h=["Cercate nei disegni i cerchietti dorati con un numero.","Nella carta 2, il santuario, ci sono due numeri nascosti.","Prendete le carte 5 e 8."]),
-  dict(done=[16],t="La cassa",h=["Trovate i due segni del lucchetto sulla tavoletta (carta 8).","Leggete da destra a sinistra.","Il primo segno vale 1, il secondo 6: carta 16."]),
-  dict(done=[29],t="Come si parte?",h=["Nel disegno del fiume (carta 10) ci sono due numeri nascosti.","Premete «Combina»: un oggetto rosso e un oggetto blu.","Il remo (7) + la barca (22) = carta 29."]),
-  dict(done=[27],t="I tre rami",h=["Leggete la piuma grigia (carta 19).","Contate solo le piume grigie, non quelle bianche.","Il ramo di mezzo ha 3 piume grigie: carta 27."]),
-  dict(done=[30],t="Becco non molla",h=["Nel disegno del canneto c'è un numero nascosto su Becco.","Becco ha fame… Combinate il panino con Becco.","Il panino (12) + Becco (18) = carta 30."]),
-  dict(done=[50],t="Il cavallino in acqua",h=["Cercate il numero vicino alle bolle (carta 30).","Serve la corda trovata nella cassa.","La corda (15) + le bolle (35) = carta 50."]),
-  dict(done=[43],t="L'altare",h=["Guardate di nuovo la carta 2, il santuario.","Prima cifra: i cavallini. Seconda cifra: le torce accese.","4 cavallini e 3 torce: carta 43."]),
- ])
-
 P['ep1a']=dict(base='ep1',level='a',title="Il cavallino d'oro",place="Este, VI secolo a.C.",
  intro="Nel santuario della dea Reitia, a Este, i Veneti antichi offrivano statuette e lamine di bronzo. Becco ha rubato un cavallino d'oro. Versione con più storia vera e indizi meno espliciti.",
  drop=[43],
@@ -117,28 +85,6 @@ P['ep1a']=dict(base='ep1',level='a',title="Il cavallino d'oro",place="Este, VI s
  hints_replace={'L\'altare (carta 39)':dict(done=[34],t="L'altare (carta 39)",h=["Guardate di nuovo la carta 2: cavallini di bronzo e torce accese.","4 cavallini e 3 torce fanno 43… ma va scritto come i Veneti.","Da destra a sinistra: carta 34."])},
  hint_del=[])
 
-P['ep2k']=dict(base='ep2',level='k',title="Amici di Roma",place="Patavium (Padova), circa 2.050 anni fa",
- intro="Becco ha preso i rotoli del giovane Tito! Ritrovateli nella Padova dei Romani. Versione corta e facile, per i più piccoli.",
- drop=[18,142],
- text={
-  1:"Patavium, oggi Padova, tanto tempo fa. Qui vivono Veneti e Romani, amici. Il giovane Tito ha perso i suoi rotoli: li ha presi Becco! Prendete le carte **2**, **3** e **4**.",
-  11:"«I Romani scrivevano i numeri con le lettere: I = 1, V = 5, X = 10, L = 50. Si sommano: XX = 20. Ma la I PRIMA della V toglie 1: IV = 4.»",
-  6:"Sul miliario, la colonna di pietra della strada, c'è scritto XXIV. Usate il taccuino di Sofia (carta 11): XX = 20 e IV = 4. Quante miglia mancano al porto? Il numero è la carta da prendere.",
-  5:"Leo annusa una piuma di Becco: «Sa d'olio!» Cercate l'anfora dell'olio, quella con le olive disegnate. Sotto c'è il suo numero romano: XL vale 40 e VI vale 6. Il numero è la carta da prendere.",
-  46:"Nell'anfora dell'olio ci sono i rotoli di Tito, un po' unti ma salvi! Tito: «Da grande scriverò tanti libri sulla storia di Roma!» Quel ragazzo diventerà Tito Livio, un grande storico.",
- },
- title_over={46:"VITTORIA!"},
- rules=dict(next={46:None}),
- final=46,
- tess={2:'patavium',11:'numeri',6:'strade',46:'livio'},
- tessere={
-  'patavium':("Patavium","Padova è una città antichissima: i Romani la chiamavano Patavium."),
-  'numeri':("I numeri romani","I Romani scrivevano i numeri con le lettere: I, V, X, L, C…"),
-  'strade':("Le strade romane","I Romani costruivano strade di pietra e mettevano colonne con le distanze."),
-  'livio':("Tito Livio","Tito Livio, nato a Padova, scrisse la storia di Roma in tantissimi libri."),
- },
- hint_del_done=[142])
-
 P['ep2a']=dict(base='ep2',level='a',title="Amici di Roma",place="Patavium, I secolo a.C.",
  intro="Patavium è una delle città più ricche dell'Italia romana. Il giovane Tito, futuro grande storico, ha perso i suoi rotoli. Versione con più storia vera e indizi meno espliciti.",
  text={
@@ -157,23 +103,6 @@ P['ep2a']=dict(base='ep2',level='a',title="Amici di Roma",place="Patavium, I sec
   'strade':("Il miglio romano","Il miglio romano era di mille passi doppi, circa 1.480 metri. I miliari, colonne di pietra lungo le vie, indicavano la distanza e spesso il nome di chi aveva costruito o restaurato la strada."),
   'anfore':("Anfore e garum","Le anfore trasportavano olio, vino e garum, la salsa di pesce fermentato amatissima dai Romani. Sulle anfore si scrivevano spesso a pennello contenuto e provenienza."),
   'livio':("Tito Livio","Nato a Patavium nel 59 a.C., Tito Livio scrisse gli «Ab Urbe condita libri», 142 libri di storia di Roma. Se ne conservano 35. Morì nella sua città nel 17 d.C."),
- })
-
-P['ep3k']=dict(base='ep3',level='k',title="Fuga in laguna",place="Altino e la laguna, tanto tempo fa",
- intro="Le famiglie di Altino scappano sulle isole della laguna. Aiutate Elena a costruire una casa sull'acqua. Versione facile, per i più piccoli.",
- text={
-  1:"Altino, tanto tempo fa. Arriva un re cattivo, Attila, e la gente scappa in barca verso le isole della laguna. Aiutate Elena e la sua famiglia! Prendete le carte **2**, **3** e **4**.",
-  3:"«Andiamo sulle isole: lì saremo al sicuro. Ma attenti, l'acqua è bassa: bisogna seguire i pali piantati nell'acqua!»",
-  11:"«Nella laguna l'acqua profonda è segnata da gruppi di pali: le briccole. Seguite sempre le briccole, se no la barca si ferma nel fango!»",
-  9:"Seguite con il dito la strada con le briccole fino alla fine, senza saltarne nessuna. Il numero dell'isola dove arrivate è la carta da prendere.",
-  32:"La nonna: «Prima entra l'acqua del mare, poi il sole la asciuga, alla fine resta il sale.» Prima cifra: la vasca con l'acqua del mare. Seconda cifra: la vasca con il sale bianco.",
-  50:"Bum, bum! I pali entrano nel fango e la casa sui pali è pronta. Leo: «Da queste casette sull'acqua nascerà una città bellissima: Venezia!»",
- },
- tessere={
-  'briccole':("Le briccole","In laguna ci sono pali piantati nell'acqua: mostrano dove le barche possono passare."),
-  'pali':("Case sui pali","Il fango è molle, così le case si costruiscono sopra tanti pali di legno."),
-  'sale':("L'oro bianco","Con l'acqua del mare e il sole si fa il sale. Una volta valeva tantissimo!"),
-  'venezia':("Nasce Venezia","Dalle casette sulle isole della laguna, piano piano, è nata Venezia."),
  })
 
 P['ep3a']=dict(base='ep3',level='a',title="Fuga in laguna",place="Altino e la laguna, anno 452",
