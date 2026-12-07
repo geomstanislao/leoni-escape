@@ -150,7 +150,16 @@ def build_cards(pid,shrink={}):
         out[str(n)]=rewrap(bc[str(src)],n=n,typ=typ,title=title,strip=(None if strip=='-' else strip if strip else False),text=text,H=shrink.get(n)); changed.append(n)
     if p.get('new_cards'):  # carte nuove disegnate apposta per questa versione (numero -> HTML)
         for k,h in json.load(open(SD+'episodi/'+p['new_cards'])).items(): out[str(k)]=h
+    if p.get('art'):  # immagini (es. Pippit) al posto del disegno SVG: numero -> contenuto SVG (immagine + cerchietti)
+        for k,inner in json.load(open(SD+'episodi/'+p['art'])).items():
+            if k in out: out[k]=put_art(out[k],inner)
     return out,changed
+
+def put_art(h,inner):
+    # sostituisce il contenuto del disegno principale (svg role="img") tenendo il viewBox 215xH
+    m=re.search(r'(<svg viewBox="0 0 215 (\d+)"[^>]*role="img"[^>]*>)(.*?)(</svg>)',h,re.S)
+    if not m: return h
+    return h[:m.start()]+m.group(1)+inner.replace('{H}',m.group(2))+m.group(4)+h[m.end():]
 
 if __name__=='__main__':
     import subprocess
