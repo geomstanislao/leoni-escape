@@ -24,6 +24,7 @@ for k,v in (p.get('clone') or {}).items():
     c=dict(src); c['n']=int(k); c['typ']=v[1] or src['typ']; c['text']=v[4]
     for f in ('req','next','disc','keep','final','tess'): c.pop(f,None)
     cards[int(k)]=c
+for k,v in (p.get('add') or {}).items(): cards[int(k)]={'n':int(k),'typ':v['typ'],'title':v['title']}
 for f,d in (p.get('rules') or {}).items():
     for k,v in d.items():
         k=int(k)

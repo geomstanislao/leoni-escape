@@ -55,6 +55,8 @@ def rewrap(src_html,n=None,typ=None,title=None,text=None,strip=False,H=None,keep
 # ---------------------------------------------------------------- patches
 # drop: cards removed; text/title: overrides; rules: req/next/disc/keep overrides (None deletes);
 # clone: new card numbers made from another card's art {new:(src, typ, title, strip, text)}
+# clone strip '-' = togli la striscia gialla.
+# new_cards: file JSON con carte nuove disegnate apposta (numero -> HTML); add: {n:{typ,title}} tipo delle carte nuove (per oggetti e controlli)
 P={}
 
 P['ep1a']=dict(base='ep1',level='a',title="Il cavallino d'oro",place="Este, VI secolo a.C.",
@@ -145,7 +147,9 @@ def build_cards(pid,shrink={}):
             out[k]=rewrap(h,title=p.get('title_over',{}).get(n),text=p.get('text',{}).get(n),H=H); changed.append(n)
         else: out[k]=h
     for n,(src,typ,title,strip,text) in p.get('clone',{}).items():
-        out[str(n)]=rewrap(bc[str(src)],n=n,typ=typ,title=title,strip=strip if strip else False,text=text,H=shrink.get(n)); changed.append(n)
+        out[str(n)]=rewrap(bc[str(src)],n=n,typ=typ,title=title,strip=(None if strip=='-' else strip if strip else False),text=text,H=shrink.get(n)); changed.append(n)
+    if p.get('new_cards'):  # carte nuove disegnate apposta per questa versione (numero -> HTML)
+        for k,h in json.load(open(SD+'episodi/'+p['new_cards'])).items(): out[str(k)]=h
     return out,changed
 
 if __name__=='__main__':

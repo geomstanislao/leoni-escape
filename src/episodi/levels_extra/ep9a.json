@@ -3,7 +3,7 @@
  "level": "a",
  "title": "Lepanto",
  "place": "Golfo di Lepanto, 7 ottobre 1571",
- "intro": "Dopo l'attacco ottomano a Cipro, papa Pio V mette insieme Venezia e la Spagna nella Lega Santa. Una puntata di galee, numeri e diplomazia, con più storia vera e indizi meno espliciti.",
+ "intro": "Dopo l'attacco ottomano a Cipro, papa Pio V mette insieme Venezia e la Spagna nella Lega Santa. Galee, numeri e lo schieramento della flotta: liberate i rematori e portateli in salvo.",
  "text": {
   "1": "Golfo di Lepanto, 7 ottobre 1571. Dopo l'attacco ottomano a Cipro, possedimento veneziano, papa Pio V ha riunito Venezia, la Spagna e lo Stato della Chiesa nella Lega Santa. Leo vi porta a bordo di una galeazza veneziana! Prendete le carte **2**, **3** e **4**.",
   "2": "La flotta della Lega, riunita a Messina e al comando di Don Giovanni d'Austria. Davanti a tutte, sei galeazze: navi nate nell'Arsenale di Venezia. Guardate bene il disegno!",
@@ -14,12 +14,13 @@
   "6": "Venier vuole sapere quante galee la Lega schiera oltre a quelle veneziane. I dati sono nel taccuino di Sofia. Il risultato è la carta da prendere.",
   "102": "Sono 102 le galee degli alleati. Venier dà ordini con la tromba e le galeazze avanzano. Su una nave ottomana ci sono rematori incatenati: bisogna liberarli! Guardate bene il disegno.",
   "8": "Catene di ferro chiuse con un lucchetto. Sulle galee ottomane i rematori erano spesso schiavi o prigionieri, incatenati al banco. La chiave? Ce l'ha… indovinate chi!",
-  "29": "Clack! Le catene si aprono: i rematori sono liberi! I cristiani liberati dalle galee ottomane furono migliaia: le fonti parlano di 12.000-15.000. A Venezia si festeggiò per giorni, con le campane a festa."
+  "29": "Clack! Le catene si aprono: i rematori sono liberi! Ma la galea è senza guida e scivola verso le secche. Bisogna raggiungere la divisione di Agostino Barbarigo, la più vicina alla costa. Prendete la galea (carta **22**) e lo schema della flotta (carta **40**)."
  },
  "tess": {
   "2": "lega",
   "11": "galeazze",
-  "29": "liberi"
+  "52": "schieramento",
+  "31": "liberi"
  },
  "tessere": {
   "lega": [
@@ -33,6 +34,10 @@
   "liberi": [
    "Una vittoria che costò cara",
    "I cristiani liberati dalle galee ottomane furono, secondo le fonti, tra 12.000 e 15.000. La vittoria ebbe un forte valore simbolico in tutta Europa, ma Venezia, rimasta sola dopo il ritiro degli alleati, firmò nel 1573 una pace separata con gli Ottomani e cedette loro Cipro."
+  ],
+  "schieramento": [
+   "Lo schieramento della Lega",
+   "A Lepanto la Lega si dispose con tre divisioni in prima linea e una di riserva: a nord, vicino alla costa, il veneziano Agostino Barbarigo con 53 galee; al centro Don Giovanni d'Austria con 62; a sud il genovese Gian Andrea Doria con 53; dietro, la riserva di Álvaro de Bazán. Ogni divisione di prima linea aveva con sé due galeazze veneziane."
   ]
  },
  "hints": [
@@ -79,6 +84,28 @@
     "Un oggetto rosso e un oggetto blu: chiave e lucchetto.",
     "Chiave (21) + catene (8) = carta 29."
    ]
+  },
+  {
+   "done": [
+    52
+   ],
+   "t": "Lo schieramento (carta 40)",
+   "h": [
+    "Barbarigo comandava la divisione più vicina alla costa: nel disegno è quella in alto.",
+    "Contate le galee di quella divisione e solo le galeazze davanti a lei.",
+    "5 galee e 2 galeazze: carta 52."
+   ]
+  },
+  {
+   "done": [
+    31
+   ],
+   "t": "In salvo",
+   "h": [
+    "La galea dei liberati è un oggetto blu: le serve qualcosa per tenere la rotta.",
+    "La bussola di Sofia è un oggetto rosso.",
+    "Bussola (9) + galea (22) = carta 31."
+   ]
   }
  ],
  "test_path": [
@@ -94,7 +121,105 @@
   14,
   "C12+14",
   21,
-  "C21+8"
+  "C21+8",
+  22,
+  40,
+  52,
+  9,
+  "C9+22"
  ],
- "final": 29
+ "final": 31,
+ "title_over": {
+  "29": "LIBERI!"
+ },
+ "clone": {
+  "22": [
+   29,
+   "OGGETTO BLU",
+   "LA GALEA DEI LIBERATI",
+   "-",
+   "La galea liberata, con i rematori di nuovo ai remi. Sono pronti a partire, ma senza una rotta rischiano di finire sulle secche."
+  ],
+  "62": [
+   14,
+   "SBAGLIATO",
+   "NON QUELLA!",
+   "-",
+   "«Ah ah! Sei galee e due galeazze: quella è la divisione di centro, di Don Giovanni d'Austria!» Becco se la ride. Cercate quella vicina alla costa. Perdete 1 piuma e riprovate."
+  ],
+  "56": [
+   3,
+   "SBAGLIATO",
+   "TROPPE GALEAZZE",
+   "-",
+   "«Sei galeazze? Sono tutte quelle della flotta! Davanti a ogni divisione di prima linea ce ne sono soltanto due.» Perdete 1 piuma e riprovate."
+  ]
+ },
+ "new_cards": "ep9a_new.json",
+ "add": {
+  "40": {
+   "typ": "ENIGMA",
+   "title": "LO SCHIERAMENTO"
+  },
+  "52": {
+   "typ": "RISPOSTA",
+   "title": "GIUSTO!"
+  },
+  "9": {
+   "typ": "OGGETTO ROSSO",
+   "title": "LA BUSSOLA"
+  },
+  "31": {
+   "typ": "COMBINAZIONE",
+   "title": "IN SALVO!"
+  }
+ },
+ "rules": {
+  "req": {
+   "22": [
+    29
+   ],
+   "40": [
+    29
+   ],
+   "62": [
+    40
+   ],
+   "56": [
+    40
+   ],
+   "52": [
+    40
+   ],
+   "9": [
+    52
+   ],
+   "31": [
+    9,
+    22
+   ]
+  },
+  "next": {
+   "29": [
+    22,
+    40
+   ],
+   "52": [
+    9
+   ]
+  },
+  "disc": {
+   "52": [
+    40
+   ],
+   "31": [
+    9,
+    22
+   ]
+  }
+ },
+ "wrong_add": [
+  62,
+  56
+ ]
 }

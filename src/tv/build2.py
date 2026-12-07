@@ -86,6 +86,9 @@ def apply(pid,p):
         return {k:[x for x in v if x not in D] if isinstance(v,list) else v for k,v in d.items() if int(k) not in D}
     for f in ('req','disc','keep','next'): E[f]=filt(E[f])
     E['obj']={k:v for k,v in E['obj'].items() if int(k) not in D}
+    for n,v in list(p.get('clone',{}).items())+[(n,(None,a['typ'],a['title'])) for n,a in p.get('add',{}).items()]:
+        if v[1] in ('OGGETTO ROSSO','OGGETTO BLU'):
+            t=(v[2] or '').lower(); E['obj'][int(n)]=['r' if v[1].endswith('ROSSO') else 'b',t]
     E['wrong']=[x for x in E['wrong'] if x not in D]+p.get('wrong_add',[])
     for f,d in p.get('rules',{}).items():
         for k,v in d.items():
