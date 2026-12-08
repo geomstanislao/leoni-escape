@@ -16,14 +16,16 @@
   "22": "Becco molla la tavoletta. Il paiza era una lastra di metallo con un'iscrizione del Khan: chi la mostrava poteva ottenere cavalli, cibo e alloggio nelle stazioni di posta dell'impero. Prendete la carta **50**.",
   "50": "Marco torna a Venezia, ma anni dopo è prigioniero a Genova (secondo la tradizione, catturato a Curzola nel 1298). Qui detta i suoi ricordi a Rustichello da Pisa, che scrive in francese. Quanto durò il viaggio? Le date sono sul cartello.",
   "25": "Il conto non torna: ricontate gli anni tra la partenza e il ritorno. Perdete 1 piuma e riprovate.",
-  "24": "Il viaggio durò 24 anni. Il libro descrisse all'Europa la Cina, l'India e il «Cipango», il Giappone, che Marco non vide mai ma di cui sentì parlare. Becco brontola: «Io volevo solo la tavoletta d'oro…»"
+  "24": "Il viaggio durò 24 anni. Il libro porta in Europa la Cina, l'India e il «Cipango» (il Giappone, che Marco non vide mai). Ma Rustichello è inquieto: manca una pagina, e Becco fischietta troppo innocente. Prendete la carta **60**."
  },
  "tess": {
   "2": "khan",
   "11": "carta",
   "16": "carbone",
   "22": "paiza",
-  "24": "milione"
+  "24": "milione",
+  "180": "posta",
+  "6": "flotta"
  },
  "tessere": {
   "khan": [
@@ -45,6 +47,14 @@
   "milione": [
    "Il Milione",
    "Marco Polo tornò a Venezia nel 1295, dopo ventiquattro anni. Il libro, dettato a Rustichello da Pisa verso il 1298 durante la prigionia a Genova, fu scritto in franco-italiano col titolo «Devisement dou monde»; fu poi chiamato Il Milione. Marco morì a Venezia nel 1324."
+  ],
+  "posta": [
+   "La posta del Gran Khan",
+   "Il sistema postale mongolo (yam) aveva stazioni lungo le strade, con cavalli freschi, cibo e alloggio per messaggeri e viaggiatori autorizzati. Marco Polo ne rimase colpito: chi mostrava un paiza poteva servirsene."
+  ],
+  "flotta": [
+   "La flotta della principessa",
+   "Intorno al 1291 i Polo lasciarono la Cina dal porto di Zayton (Quanzhou) accompagnando una principessa mongola, Kököchin, promessa sposa del sovrano di Persia Arghun. Le fonti parlano di 14 grandi navi e di circa 600 persone. Arrivarono in Persia dopo circa due anni di viaggio: Arghun era morto e la principessa sposò suo figlio Ghazan."
   ]
  },
  "hints": [
@@ -103,6 +113,51 @@
     "Quanti anni passano fra la prima e la seconda?",
     "1295 − 1271 = 24: carta 24."
    ]
+  },
+  {
+   "done": [
+    180
+   ],
+   "t": "La strada del Khan",
+   "h": [
+    "Le stazioni di posta dividono la strada in tratti uguali.",
+    "Contate le casette con la bandierina: i tratti tra le due porte sono più delle casette.",
+    "5 stazioni = 6 tratti; 6 × 30 = 180."
+   ]
+  },
+  {
+   "done": [
+    13,
+    17
+   ],
+   "t": "Il porto di Zayton",
+   "h": [
+    "Il disegno nasconde due numeri.",
+    "Cercate chi comanda la flotta e qualcosa di chiuso con corde e sigilli.",
+    "Carte 13 e 17."
+   ]
+  },
+  {
+   "done": [
+    6
+   ],
+   "t": "La flotta",
+   "h": [
+    "Sofia ha scritto quante navi aveva la flotta intera.",
+    "Sottraete le navi già arrivate, quelle disegnate.",
+    "14 − 8 = 6: carta 6."
+   ]
+  },
+  {
+   "done": [
+    38
+   ],
+   "t": "La cassa di Becco",
+   "h": [
+    "La cassa è chiusa con sigilli: chi può farli togliere?",
+    "Un oggetto rosso e un oggetto blu: un ordine e la cassa.",
+    "Lettera (21) + cassa (17) = carta 38."
+   ]
   }
  ],
  "test_path": [
@@ -120,7 +175,180 @@
   10,
   "C12+10",
   50,
-  24
+  24,
+  60,
+  61,
+  180,
+  63,
+  13,
+  17,
+  64,
+  6,
+  21,
+  "C21+17",
+  70
  ],
- "final": 24
+ "final": 70,
+ "title_over": {
+  "24": "IL LIBRO È FATTO"
+ },
+ "clone": {
+  "150": [
+   25,
+   "SBAGLIATO",
+   "SOLO LE STAZIONI!",
+   "-",
+   "«Ah, avete contato solo le casette! Ma i tratti di strada sono più delle stazioni: ci sono anche quelli fino alle due porte.» Perdete 1 piuma e riprovate."
+  ],
+  "8": [
+   3,
+   "SBAGLIATO",
+   "SOLO LE NAVI VISTE",
+   "-",
+   "«Quelle le avete già contate: sono nel disegno!» Sofia vuole sapere quante ne MANCANO all'appello. Perdete 1 piuma e riprovate."
+  ],
+  "14": [
+   25,
+   "SBAGLIATO",
+   "TROPPE NAVI",
+   "-",
+   "«Quattordici è tutta la flotta, ma alcune navi sono già in porto!» Contate quelle disegnate e sottraete. Perdete 1 piuma e riprovate."
+  ]
+ },
+ "new_cards": "ep8a_new.json",
+ "add": {
+  "60": {
+   "typ": "PERSONAGGIO",
+   "title": "RUSTICHELLO DA PISA"
+  },
+  "61": {
+   "typ": "ENIGMA",
+   "title": "LA POSTA DEL KHAN"
+  },
+  "180": {
+   "typ": "RISPOSTA",
+   "title": "GIUSTO!"
+  },
+  "63": {
+   "typ": "LUOGO",
+   "title": "IL PORTO DI ZAYTON"
+  },
+  "13": {
+   "typ": "PERSONAGGIO",
+   "title": "IL CAPITANO"
+  },
+  "17": {
+   "typ": "OGGETTO BLU",
+   "title": "LA CASSA SIGILLATA"
+  },
+  "64": {
+   "typ": "ENIGMA",
+   "title": "LA FLOTTA DELLA PRINCIPESSA"
+  },
+  "6": {
+   "typ": "RISPOSTA",
+   "title": "GIUSTO!"
+  },
+  "21": {
+   "typ": "OGGETTO ROSSO",
+   "title": "LA LETTERA DEL KHAN"
+  },
+  "38": {
+   "typ": "COMBINAZIONE",
+   "title": "LA CASSA SI APRE"
+  },
+  "70": {
+   "typ": "RISPOSTA",
+   "title": "A CASA, A VENEZIA!"
+  }
+ },
+ "rules": {
+  "req": {
+   "60": [
+    24
+   ],
+   "61": [
+    60
+   ],
+   "150": [
+    61
+   ],
+   "180": [
+    61
+   ],
+   "63": [
+    180
+   ],
+   "13": [
+    63
+   ],
+   "17": [
+    63
+   ],
+   "64": [
+    13
+   ],
+   "8": [
+    64
+   ],
+   "14": [
+    64
+   ],
+   "6": [
+    64
+   ],
+   "21": [
+    6
+   ],
+   "38": [
+    21,
+    17
+   ],
+   "70": [
+    38
+   ]
+  },
+  "next": {
+   "24": [
+    60
+   ],
+   "60": [
+    61
+   ],
+   "180": [
+    63
+   ],
+   "13": [
+    64
+   ],
+   "6": [
+    21
+   ],
+   "38": [
+    70
+   ]
+  },
+  "disc": {
+   "180": [
+    61,
+    60
+   ],
+   "6": [
+    64,
+    13
+   ],
+   "38": [
+    21,
+    17
+   ],
+   "70": [
+    38
+   ]
+  }
+ },
+ "wrong_add": [
+  150,
+  8,
+  14
+ ]
 }

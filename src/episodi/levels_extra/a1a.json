@@ -1,0 +1,331 @@
+{
+ "base": "a1",
+ "level": "a",
+ "title": "Come si elegge un doge",
+ "place": "Palazzo Ducale, aprile 1423",
+ "intro": "È morto il doge Tommaso Mocenigo. Il Maggior Consiglio deve eleggere il successore con il sistema più complicato d'Europa: un intreccio di sorteggi e votazioni pensato perché nessuna famiglia potesse comprarsi il doge. Dopo il voto, però, Becco ha ancora qualcosa in serbo: il giuramento del nuovo doge.",
+ "text": {
+  "529": "529 anni! Il sistema del 1268 durò fino al 1797 e a Foscari toccò il primo giorno del suo dogato. Becco, però, non ha finito: ha nascosto in basilica la penna e la pergamena del giuramento. Prendete le carte **60** e **61**."
+ },
+ "title_over": {
+  "529": "529 ANNI!"
+ },
+ "tess": {
+  "2": "maggior",
+  "11": "procedura",
+  "9": "ballottino",
+  "82": "sevipiace",
+  "529": "durata",
+  "38": "promissione",
+  "34": "foscari"
+ },
+ "tessere": {
+  "maggior": [
+   "Il Maggior Consiglio",
+   "Era l'assemblea di tutti i nobili veneziani adulti: nel Quattrocento più di mille membri. Dal 1297 (la «Serrata») ne fecero parte solo le famiglie già presenti, iscritte poi nel Libro d'oro. Eleggeva quasi tutte le cariche, doge compreso."
+  ],
+  "procedura": [
+   "Dieci passaggi per un doge",
+   "Dal 1268 il doge veniva eletto in dieci passaggi, alternando sorteggi e votazioni: 30, 9, 40, 12, 25, 9, 45, 11, 41. Alla fine i 41 elettori sceglievano il doge con almeno 25 voti. La sorte rendeva imprevedibile chi avrebbe votato, e quindi inutile corromperlo in anticipo."
+  ],
+  "sevipiace": [
+   "«Se vi piace»",
+   "Per secoli il nuovo doge fu presentato al popolo con la formula «Questo è il vostro doge, se vi piace». Con Francesco Foscari, eletto il 15 aprile 1423, quel «se vi piace» sparì: il popolo non aveva più nemmeno un consenso simbolico."
+  ],
+  "ballottino": [
+   "Il ballottino",
+   "A estrarre le balote dall'urna era un ragazzino, il «ballottino», preso da fuori e quindi estraneo alle famiglie nobili. Seguiva poi il doge eletto nelle cerimonie. Dalla parola «balota» deriva l'inglese «ballot»."
+  ],
+  "durata": [
+   "Un sistema di cinque secoli",
+   "La procedura del 1268 restò in uso, con piccoli ritocchi, fino al 1797: 529 anni. Oggi matematici ed economisti la studiano come uno dei primi esempi di regole elettorali pensate contro i brogli."
+  ],
+  "promissione": [
+   "La promissione ducale",
+   "Ogni doge, entrando in carica, giurava la «promissione ducale»: un elenco di limiti al suo potere, per esempio il divieto di scrivere da solo ai principi stranieri. Il più antico testo rimasto è del 1193, sotto Enrico Dandolo. Il doge era il primo servitore delle leggi, non un re."
+  ],
+  "foscari": [
+   "Il dogato più lungo",
+   "Francesco Foscari governò 34 anni, 6 mesi e 8 giorni, dal 15 aprile 1423 all'ottobre 1457: il dogato più lungo della storia di Venezia. Morì il 1° novembre 1457, a 84 anni, e gli successe Pasquale Malipiero."
+  ]
+ },
+ "clone": {
+  "61": [
+   3,
+   "PERSONAGGIO",
+   "IL CANCELLIER GRANDE",
+   "-",
+   "«Ogni doge, appena eletto, giurava la «promissione ducale»: l'elenco dei limiti al suo potere. Il testo più antico che ci resta è del 1193. Per scriverlo servono una penna e una pergamena: Becco le ha nascoste in basilica (carta **60**).»"
+  ],
+  "71": [
+   36,
+   "RISPOSTA",
+   "GIUSTO!",
+   "Risposta a: LA SORTE",
+   "Giusto: 30 + 9 + 12 + 9 + 11 = 71 sorteggi. La sorte veniva prima di ogni voto, così nessuno poteva sapere chi sarebbe stato elettore. Resta da incidere nel registro la durata del dogato: carta **72**."
+  ],
+  "222": [
+   151,
+   "SBAGLIATO",
+   "SBAGLIATO!",
+   "Risposta a: LA SORTE",
+   "Avete sommato tutti i numeri del taccuino, anche quelli delle votazioni. Contano solo le righe con il dado. Perdete 1 piuma e riprovate."
+  ],
+  "112": [
+   151,
+   "SBAGLIATO",
+   "SBAGLIATO!",
+   "Risposta a: LA SORTE",
+   "Quasi: avete aggiunto anche i 41 elettori finali, ma loro non furono estratti a sorte: votano soltanto. Perdete 1 piuma e riprovate."
+  ],
+  "35": [
+   151,
+   "SBAGLIATO",
+   "SBAGLIATO!",
+   "Risposta a: QUANTI ANNI?",
+   "Contando anche l'anno di partenza avete un anno in più. Rifate la sottrazione. Perdete 1 piuma e riprovate."
+  ],
+  "24": [
+   151,
+   "SBAGLIATO",
+   "SBAGLIATO!",
+   "Risposta a: QUANTI ANNI?",
+   "Le cifre sono quelle giuste, ma l'ordine no: ricontrollate la sottrazione. Perdete 1 piuma e riprovate."
+  ]
+ },
+ "new_cards": "a1a_new.json",
+ "add": {
+  "60": {
+   "typ": "LUOGO",
+   "title": "SAN MARCO"
+  },
+  "17": {
+   "typ": "OGGETTO ROSSO",
+   "title": "LA PENNA D'OCA"
+  },
+  "21": {
+   "typ": "OGGETTO BLU",
+   "title": "LA PERGAMENA"
+  },
+  "38": {
+   "typ": "COMBINAZIONE",
+   "title": "IL GIURAMENTO"
+  },
+  "70": {
+   "typ": "ENIGMA",
+   "title": "LA SORTE"
+  },
+  "72": {
+   "typ": "ENIGMA",
+   "title": "QUANTI ANNI?"
+  },
+  "34": {
+   "typ": "RISPOSTA",
+   "title": "VITTORIA!"
+  }
+ },
+ "rules": {
+  "req": {
+   "60": [
+    529
+   ],
+   "61": [
+    529
+   ],
+   "17": [
+    60
+   ],
+   "21": [
+    60
+   ],
+   "38": [
+    17,
+    21
+   ],
+   "70": [
+    38
+   ],
+   "222": [
+    70
+   ],
+   "112": [
+    70
+   ],
+   "71": [
+    70
+   ],
+   "72": [
+    71
+   ],
+   "35": [
+    72
+   ],
+   "24": [
+    72
+   ],
+   "34": [
+    72
+   ]
+  },
+  "next": {
+   "529": [
+    60,
+    61
+   ],
+   "38": [
+    70
+   ],
+   "71": [
+    72
+   ]
+  },
+  "disc": {
+   "38": [
+    17,
+    21
+   ],
+   "71": [
+    70
+   ],
+   "34": [
+    72
+   ]
+  }
+ },
+ "wrong_add": [
+  222,
+  112,
+  35,
+  24
+ ],
+ "final": 34,
+ "hints": [
+  {
+   "done": [
+    6,
+    9
+   ],
+   "t": "La sala del Maggior Consiglio",
+   "h": [
+    "Nel disegno ci sono due numeri nascosti.",
+    "Uno è sull'urna, l'altro sul ragazzino.",
+    "Carte 6 e 9."
+   ]
+  },
+  {
+   "done": [
+    26
+   ],
+   "t": "Becco sulle travi",
+   "h": [
+    "Il ballottino vi dice dov'è Becco: carta 14.",
+    "Becco ha fame: combinate il panino con Becco.",
+    "Panino (12) + Becco (14) = carta 26."
+   ]
+  },
+  {
+   "done": [
+    36
+   ],
+   "t": "Le balote",
+   "h": [
+    "Le balote vanno rimesse da qualche parte.",
+    "Combinate le balote con l'urna.",
+    "Balote (30) + urna (6) = carta 36."
+   ]
+  },
+  {
+   "done": [
+    82
+   ],
+   "t": "Il registro dei votanti",
+   "h": [
+    "Nel taccuino di Sofia (carta 11) cercate i passaggi con la parola VOTANO.",
+    "Votano i 9, i 12, i 9, gli 11 e i 41.",
+    "9 + 12 + 9 + 11 + 41 = 82: carta 82."
+   ]
+  },
+  {
+   "done": [
+    529
+   ],
+   "t": "Quanto durò?",
+   "h": [
+    "Il sistema nasce nel 1268 e finisce con la Repubblica.",
+    "Fate 1797 meno 1268.",
+    "529: carta 529."
+   ]
+  },
+  {
+   "done": [
+    17,
+    21
+   ],
+   "t": "San Marco",
+   "h": [
+    "Nel disegno della carta 60 ci sono due numeri nascosti.",
+    "Uno è sul leggio, l'altro vicino al calamaio.",
+    "Carte 17 e 21."
+   ]
+  },
+  {
+   "done": [
+    38
+   ],
+   "t": "Il giuramento",
+   "h": [
+    "Una cosa serve per scrivere, l'altra per essere scritta.",
+    "Un oggetto rosso e uno blu: penna e pergamena.",
+    "Penna (17) + pergamena (21) = carta 38."
+   ]
+  },
+  {
+   "done": [
+    71
+   ],
+   "t": "La sorte",
+   "h": [
+    "Nel registro (carta 70) contate le righe con il dado.",
+    "Nel taccuino di Sofia, i sorteggi sono 30, 9, 12, 9 e 11: i numeri che non vengono da una votazione.",
+    "30 + 9 + 12 + 9 + 11 = 71: carta 71."
+   ]
+  },
+  {
+   "done": [
+    34
+   ],
+   "t": "Quanti anni?",
+   "h": [
+    "La lapide dà due date.",
+    "Sottraete la prima dalla seconda.",
+    "1457 meno 1423 = 34: carta 34."
+   ]
+  }
+ ],
+ "test_path": [
+  2,
+  3,
+  4,
+  11,
+  12,
+  6,
+  9,
+  14,
+  "C12+14",
+  30,
+  "C30+6",
+  40,
+  82,
+  50,
+  529,
+  60,
+  61,
+  17,
+  21,
+  "C17+21",
+  70,
+  71,
+  72,
+  34
+ ]
+}

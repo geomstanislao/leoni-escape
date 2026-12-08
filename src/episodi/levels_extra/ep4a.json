@@ -3,7 +3,7 @@
  "level": "a",
  "title": "Il primo Doge",
  "place": "Eraclea e Malamocco, anni 697–811",
- "intro": "Dalle prime cronache veneziane alla fuga a Rialto: come la laguna bizantina scelse un capo, resistette ai Franchi e fondò la sua capitale. Versione con più storia vera e indizi meno espliciti.",
+ "intro": "Dalle prime cronache veneziane alla fuga a Rialto, fino all'arrivo di san Marco: come la laguna bizantina scelse un capo, resistette ai Franchi e fondò la sua capitale. Più storia vera, più enigmi e indizi meno espliciti.",
  "text": {
   "1": "Eraclea, anno 697. La laguna fa parte dei domini bizantini e dodici tribuni, capi delle comunità lagunari, si contendono il potere. Secondo le cronache oggi si sceglie un capo unico, un dux: il doge. Prendete le carte **2**, **3** e **4**.",
   "2": "L'assemblea di Eraclea, la «Civitas Nova» intitolata all'imperatore bizantino Eraclio. Ogni elettore depone un sassolino nel cesto del suo candidato, riconoscibile dal nastro. Ma qualcuno ha portato via dei sassolini… Guardate bene il disegno.",
@@ -18,7 +18,7 @@
   "36": "Una barca lunga e piatta, tipica della laguna: pesca poco acqua e passa dove le navi grandi si incagliano. Ma senza remo non va da nessuna parte.",
   "43": "Con il remo magico la barca piatta scivola sull'acqua bassa fino alle isole di Rialto (da «Rivus Altus», la riva alta). I Franchi restano bloccati. Ma Becco ha mescolato i cartelli delle capitali! Prendete la carta **40**.",
   "40": "Becco ha mescolato i cartelli: Eraclea, Malamocco, Rialto. Dopo la fallita impresa franca del 810 il nuovo doge, Agnello Participazio, porta il governo a Rialto. In che anno? L'anno è la carta da prendere.",
-  "811": "Giusto: 811! Agnello Participazio, eletto dopo la caduta del filofranco Obelerio, sceglie Rialto: più sicura, protetta dai fondali. Nel 812 la pace di Aquisgrana riconosce la laguna all'impero bizantino. La sua casa diventa il primo Palazzo Ducale: da qui crescerà Venezia."
+  "811": "Giusto: 811! Agnello Participazio, eletto dopo la caduta del filofranco Obelerio, sceglie Rialto: più sicura, protetta dai fondali. Nell'812 la pace di Aquisgrana riconosce la laguna all'impero bizantino. La sua casa diventa il primo Palazzo Ducale. Passano gli anni: andate al porto, carta **50**."
  },
  "tess": {
   "2": "eraclea",
@@ -27,7 +27,8 @@
   "30": "pipino",
   "35": "marea",
   "40": "capitali",
-  "811": "rialto"
+  "811": "rialto",
+  "67": "marco"
  },
  "tessere": {
   "eraclea": [
@@ -57,6 +58,10 @@
   "rialto": [
    "Rialto e il Palazzo",
    "Nell'811 Agnello Participazio trasferì la sede a Rialto («Rivus Altus»). Nell'812 la pace di Aquisgrana tra Carlo Magno e Bisanzio lasciò Venezia nell'orbita bizantina. Il Palazzo Ducale attuale, gotico, è però del XIV-XV secolo."
+  ],
+  "marco": [
+   "San Marco, nuovo patrono",
+   "Secondo la tradizione, nell'828 due mercanti veneziani, Buono da Malamocco e Rustico da Torcello, portarono da Alessandria d'Egitto il corpo di san Marco, nascosto sotto un carico di carne di maiale. Il doge Giustiniano Participazio (827-829) fece costruire una cappella accanto al palazzo: la prima basilica di San Marco. Il patrono precedente era san Teodoro."
   ]
  },
  "hints": [
@@ -125,6 +130,50 @@
     "Cercate il cartello di Rialto.",
     "L'anno è 811: carta 811."
    ]
+  },
+  {
+   "done": [
+    56
+   ],
+   "t": "Il porto di Rialto",
+   "h": [
+    "Nel disegno ci sono due numeri nascosti.",
+    "Uno è sul mercante, l'altro sulla cassa.",
+    "Carte 52 e 54; poi il mercante vi manda alla 56."
+   ]
+  },
+  {
+   "done": [
+    17
+   ],
+   "t": "Le due targhe",
+   "h": [
+    "Leggete le due date sulle targhe.",
+    "Sottraete la più vecchia dalla più recente, senza contare l'anno di partenza.",
+    "828 − 811 = 17: carta 17."
+   ]
+  },
+  {
+   "done": [
+    67
+   ],
+   "t": "La cassa",
+   "h": [
+    "La cassa è un oggetto blu: le serve un oggetto rosso.",
+    "La chiave è un oggetto rosso (carta 13).",
+    "Chiave (13) + cassa (54) = carta 67."
+   ]
+  },
+  {
+   "done": [
+    131
+   ],
+   "t": "Il muro del cantiere",
+   "h": [
+    "Leggete le due date sulle targhe.",
+    "Sottraete la più vecchia dalla più recente.",
+    "828 − 697 = 131: carta 131."
+   ]
   }
  ],
  "test_path": [
@@ -142,6 +191,157 @@
   12,
   "C7+36",
   40,
-  811
+  811,
+  50,
+  52,
+  54,
+  56,
+  17,
+  13,
+  "C13+54",
+  74,
+  131
+ ],
+ "title_over": {
+  "811": "RIALTO!"
+ },
+ "final": 131,
+ "new_cards": "ep4a_new.json",
+ "add": {
+  "50": {
+   "typ": "LUOGO",
+   "title": "RIALTO, ANNO 828"
+  },
+  "52": {
+   "typ": "PERSONAGGIO",
+   "title": "IL MERCANTE"
+  },
+  "54": {
+   "typ": "OGGETTO BLU",
+   "title": "LA CASSA SIGILLATA"
+  },
+  "56": {
+   "typ": "ENIGMA",
+   "title": "LE DUE TARGHE"
+  },
+  "17": {
+   "typ": "RISPOSTA",
+   "title": "GIUSTO!"
+  },
+  "13": {
+   "typ": "OGGETTO ROSSO",
+   "title": "LA CHIAVE DEL MAGAZZINO"
+  },
+  "67": {
+   "typ": "COMBINAZIONE",
+   "title": "LA CASSA APERTA"
+  },
+  "74": {
+   "typ": "ENIGMA",
+   "title": "IL MURO DEL CANTIERE"
+  },
+  "131": {
+   "typ": "RISPOSTA",
+   "title": "VITTORIA!"
+  }
+ },
+ "clone": {
+  "16": [
+   3,
+   "SBAGLIATO",
+   "NON È SEDICI",
+   "-",
+   "«Sedici? Avete saltato un anno!» Becco ride. Contate bene dalla targa più vecchia a quella più recente. Perdete 1 piuma e riprovate."
+  ],
+  "18": [
+   33,
+   "SBAGLIATO",
+   "NON È DICIOTTO",
+   "-",
+   "«Diciotto? Avete contato anche l'anno di partenza!» Becco ride. Perdete 1 piuma e riprovate."
+  ],
+  "114": [
+   12,
+   "SBAGLIATO",
+   "TROPPO PRESTO",
+   "-",
+   "«Centoquattordici? Quello è il tempo fino al trasferimento a Rialto, non fino all'arrivo di san Marco!» Perdete 1 piuma e riprovate."
+  ]
+ },
+ "rules": {
+  "req": {
+   "50": [
+    811
+   ],
+   "52": [
+    50
+   ],
+   "54": [
+    50
+   ],
+   "56": [
+    52
+   ],
+   "17": [
+    56
+   ],
+   "16": [
+    56
+   ],
+   "18": [
+    56
+   ],
+   "13": [
+    17
+   ],
+   "67": [
+    13,
+    54,
+    17
+   ],
+   "74": [
+    67
+   ],
+   "131": [
+    74
+   ],
+   "114": [
+    74
+   ]
+  },
+  "next": {
+   "811": [
+    50
+   ],
+   "52": [
+    56
+   ],
+   "17": [
+    13
+   ],
+   "67": [
+    74
+   ]
+  },
+  "disc": {
+   "17": [
+    56
+   ],
+   "67": [
+    13,
+    54,
+    17,
+    52,
+    50
+   ],
+   "131": [
+    74
+   ]
+  }
+ },
+ "wrong_add": [
+  16,
+  18,
+  114
  ]
 }

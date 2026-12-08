@@ -17,13 +17,15 @@
   "49": "I calafati spennellano la pece calda nelle giunture: ora lo scafo è stagno. La galea è quasi pronta… ma Becco si è piazzato sui remi. Prendete la carta **60**.",
   "60": "«I remi ve li lascio se mi dite quanti uomini servono per vogare!» Contate i banchi su un fianco della galea: su ogni banco siedono tre rematori, ciascuno con il proprio remo.",
   "75": "Avete contato i rematori di un fianco solo: la galea girerebbe in tondo! Perdete 1 piuma e riprovate.",
-  "150": "150 rematori, 25 × 2 × 3. La galea scivola fuori dall'Arsenale e il re resta senza parole. Becco brontola: «Uffa, siete troppo bravi!»"
+  "150": "150 rematori, 25 × 2 × 3. La galea scivola fuori dall'Arsenale e il re resta senza parole. Becco brontola: «Uffa, siete troppo bravi!» Ma la galea è ancora nuda: servono vela e albero. Prendete la carta **80**."
  },
  "tess": {
   "2": "arsenale",
   "11": "catena",
   "49": "pece",
-  "150": "galea"
+  "150": "galea",
+  "35": "lido",
+  "21": "zucchero"
  },
  "tessere": {
   "arsenale": [
@@ -41,6 +43,14 @@
   "galea": [
    "Enrico III a Venezia",
    "Di ritorno dalla Polonia, nel luglio 1574 Enrico III fu accolto a Venezia con grandi feste. Secondo la tradizione, all'Arsenale una galea fu costruita e armata nel tempo di un banchetto. Tre anni prima, a Lepanto, le galee e le galeazze veneziane avevano sconfitto la flotta ottomana."
+  ],
+  "lido": [
+   "L'arrivo di Enrico III",
+   "Il 18 luglio 1574 Enrico III entrò a Venezia e vi restò otto giorni, tra feste e banchetti. Al Lido Palladio progettò per lui un arco di trionfo e una loggia con dipinti di Tintoretto e Veronese; ogni arte della città preparò una barca decorata."
+  ],
+  "zucchero": [
+   "Il banchetto di zucchero",
+   "Al banchetto di Palazzo Ducale per Enrico III c'erano oltre 300 statuine di zucchero dorato, alte circa trenta centimetri, modellate dallo speziere Nicolò della Cavaliera. Al centro: una regina seduta tra due tigri."
   ]
  },
  "hints": [
@@ -88,6 +98,39 @@
     "Ricordate che la galea ha due fianchi.",
     "25 × 3 × 2 = 150: carta 150."
    ]
+  },
+  {
+   "done": [
+    47
+   ],
+   "t": "Il magazzino",
+   "h": [
+    "Il disegno del magazzino nasconde due cerchietti dorati.",
+    "Uno è su una vela arrotolata, l'altro sull'albero.",
+    "Vela (17, rossa) + albero (30, blu) = carta 47."
+   ]
+  },
+  {
+   "done": [
+    35
+   ],
+   "t": "L'arrivo al Lido",
+   "h": [
+    "Contate le bandiere sulle barche, per colore.",
+    "Prima cifra: bandiere rosse; seconda: bandiere blu. Le gialle non contano.",
+    "3 rosse e 5 blu: carta 35."
+   ]
+  },
+  {
+   "done": [
+    21
+   ],
+   "t": "Le statuine di zucchero",
+   "h": [
+    "Quanti posti ci sono in tutto sui vassoi?",
+    "Quattro vassoi da sei posti, meno i posti rimasti vuoti.",
+    "24 − 3 = 21: carta 21."
+   ]
   }
  ],
  "test_path": [
@@ -102,7 +145,142 @@
   40,
   "C9+40",
   60,
-  150
+  150,
+  80,
+  17,
+  30,
+  "C17+30",
+  81,
+  35,
+  84,
+  88,
+  21
  ],
- "final": 150
+ "final": 21,
+ "title_over": {
+  "150": "LA GALEA ESCE!"
+ },
+ "clone": {
+  "53": [
+   6,
+   "SBAGLIATO",
+   "CIFRE SCAMBIATE",
+   "-",
+   "«Cinque barche rosse e tre blu? Rileggete la stampa: prima le rosse, poi le blu!» borbotta il proto. Perdete 1 piuma e riprovate."
+  ],
+  "24": [
+   60,
+   "SBAGLIATO",
+   "TROPPI POSTI",
+   "-",
+   "Avete contato anche i posti vuoti! Becco se la ride con il becco pieno di zucchero. Contate solo le statuine rimaste. Perdete 1 piuma e riprovate."
+  ]
+ },
+ "new_cards": "ep6a_new.json",
+ "add": {
+  "80": {
+   "typ": "LUOGO",
+   "title": "IL MAGAZZINO DELL'ARSENALE"
+  },
+  "17": {
+   "typ": "OGGETTO ROSSO",
+   "title": "LA VELA"
+  },
+  "30": {
+   "typ": "OGGETTO BLU",
+   "title": "L'ALBERO"
+  },
+  "47": {
+   "typ": "COMBINAZIONE",
+   "title": "GALEA ARMATA!"
+  },
+  "81": {
+   "typ": "ENIGMA",
+   "title": "L'ARRIVO AL LIDO"
+  },
+  "35": {
+   "typ": "RISPOSTA",
+   "title": "IL CORTEO"
+  },
+  "84": {
+   "typ": "LUOGO",
+   "title": "IL BANCHETTO DEL RE"
+  },
+  "88": {
+   "typ": "ENIGMA",
+   "title": "LE STATUINE DI ZUCCHERO"
+  },
+  "21": {
+   "typ": "RISPOSTA",
+   "title": "BRINDISI!"
+  }
+ },
+ "rules": {
+  "req": {
+   "80": [
+    150
+   ],
+   "17": [
+    80
+   ],
+   "30": [
+    80
+   ],
+   "47": [
+    17,
+    30
+   ],
+   "81": [
+    47
+   ],
+   "35": [
+    81
+   ],
+   "53": [
+    81
+   ],
+   "84": [
+    35
+   ],
+   "88": [
+    84
+   ],
+   "24": [
+    88
+   ],
+   "21": [
+    88
+   ]
+  },
+  "next": {
+   "150": [
+    80
+   ],
+   "47": [
+    81
+   ],
+   "35": [
+    84
+   ],
+   "84": [
+    88
+   ]
+  },
+  "disc": {
+   "47": [
+    17,
+    30
+   ],
+   "35": [
+    81
+   ],
+   "21": [
+    88
+   ]
+  }
+ },
+ "wrong_add": [
+  53,
+  24
+ ]
 }

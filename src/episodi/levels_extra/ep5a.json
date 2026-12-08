@@ -3,26 +3,28 @@
  "level": "a",
  "title": "Il furto di San Marco",
  "place": "Alessandria d'Egitto e Venezia, anno 828",
- "intro": "Nell'828 due mercanti veneziani portano a Venezia le spoglie di san Marco: una vicenda che la città trasformò nel suo mito di fondazione. Versione con più storia vera e indizi meno espliciti.",
+ "intro": "Nell'828 due mercanti veneziani portano a Venezia le spoglie di san Marco: una vicenda che la città trasformò nel suo mito di fondazione. Dal Faro di Alessandria alla Piazzetta e alla basilica: più enigmi, più storia vera, indizi meno espliciti.",
  "text": {
   "1": "Alessandria d'Egitto, anno 828. La città, fondata da Alessandro Magno, appartiene al califfato abbasside. Due mercanti veneziani, Buono da Malamocco e Rustico da Torcello, vogliono portare a Venezia le spoglie di san Marco evangelista. Prendete le carte **2**, **3** e **4**.",
   "2": "Il porto di Alessandria, dominato dal Faro, una delle sette meraviglie del mondo antico. Qui approdano navi da tutto il Mediterraneo. Guardate bene il disegno!",
   "3": "«Secondo la tradizione Marco predicò ad Alessandria e vi morì martire. Ma le guardie ispezionano ogni carico che sale a bordo: se scoprono le spoglie, non partiremo. Serve un'astuzia.»",
   "11": "Appunti di Sofia: «Le norme alimentari islamiche vietano la carne di maiale, considerata impura. Le guardie della dogana ne stavano alla larga.»",
-  "13": "Avvolgete le spoglie in un telo, mettetele nella cesta e copritele di carne salata. Per i controlli, quel carico è intoccabile. Ora serve la nave giusta: prendete la carta **23**.",
+  "13": "Avvolgete le spoglie in un telo, mettetele nella cesta e copritele di carne salata. Per i controlli, quel carico è intoccabile. Si salpa al tramonto: prendete la carta **17**.",
   "23": "Buono: «Nel porto ci sono tre navi. La nostra ha due alberi e le vele a strisce. Il fanale verde? Non è dei nostri.» Il numero della nave è la carta da prendere.",
   "34": "Le guardie si tappano il naso, gridano «Khanzir!» («maiale» in arabo) e fanno passare la cesta: così racconta la tradizione. Si salpa per Venezia, ma sull'albero c'è un passeggero inatteso. Prendete la carta **40**.",
   "40": "«Che profumo di prosciutto!» Becco è convinto che la cesta contenga prelibatezze e vuole aprirla. Serve una distrazione che solletichi il suo palato.",
   "60": "Venezia, 828. Il doge Giustiniano Participazio accoglie le spoglie e le fa custodire nel suo palazzo. Fino ad allora il patrono era san Teodoro, un santo soldato bizantino: ora Venezia ha un santo tutto suo. Prendete la carta **61**.",
   "61": "I simboli dei quattro evangelisti vengono dalle visioni di Ezechiele e dell'Apocalisse; san Girolamo li assegnò a Matteo (uomo), Luca (bue) e Giovanni (aquila). Il Vangelo di Marco si apre con una voce che grida nel deserto. Chi è il suo simbolo? Il numero è la carta da prendere.",
-  "74": "È il leone alato! Sul suo libro aperto c'è scritto: «Pax tibi Marce evangelista meus». Leo: «Ecco chi sono: un cucciolo del Leone di San Marco!»"
+  "74": "È il leone alato! Sul suo libro aperto c'è scritto: «Pax tibi Marce evangelista meus». Leo: «Ecco chi sono: un cucciolo del Leone di San Marco!» Ma la storia continua: Leo vi porta avanti nel tempo, sul molo di Venezia. Prendete la carta **70**."
  },
  "tess": {
   "2": "alessandria",
   "34": "maiale",
   "60": "reliquie",
   "61": "evangelisti",
-  "74": "leone"
+  "74": "leone",
+  "36": "faro",
+  "54": "basilica"
  },
  "tessere": {
   "alessandria": [
@@ -44,6 +46,14 @@
   "leone": [
    "Il leone di Venezia",
    "Il leone alato di san Marco è dal Medioevo il simbolo di Venezia e compare su bandiere, monete e palazzi in tutto il Mediterraneo. Fino al 1797 comparve su bandiere, monete e palazzi, e su una delle due colonne della Piazzetta."
+  ],
+  "faro": [
+   "Il Faro di Alessandria",
+   "Costruito nel III secolo a.C. sotto i primi Tolomei, era una torre di tre parti sovrapposte: base quadrata, parte centrale ottagonale e cima cilindrica. Era una delle sette meraviglie del mondo antico; i terremoti lo danneggiarono più volte e le ultime rovine furono usate nel 1480 per costruire il forte di Qaitbay."
+  ],
+  "basilica": [
+   "La basilica di San Marco",
+   "La prima chiesa fu voluta dal doge Giustiniano Participazio per testamento e completata sotto il fratello Giovanni, entro l'836. Fu danneggiata gravemente nel 976 e la chiesa attuale, a cinque cupole, fu consacrata nel 1094. I quattro cavalli di bronzo vennero da Costantinopoli dopo la Quarta Crociata. Le due colonne della Piazzetta, con san Teodoro e il leone, furono portate dall'Oriente ed erette nel XII secolo."
   ]
  },
  "hints": [
@@ -68,6 +78,17 @@
     "Rileggete il taccuino di Sofia (carta 11): cosa evitavano le guardie?",
     "Combinate un oggetto rosso con un oggetto blu.",
     "Cesta (5) + carne (8) = carta 13."
+   ]
+  },
+  {
+   "done": [
+    36
+   ],
+   "t": "Il Faro",
+   "h": [
+    "Contate le parti sovrapposte della torre e le navi con la vela spiegata.",
+    "Le navi ormeggiate hanno la vela ammainata: non contano.",
+    "3 parti e 6 navi: carta 36."
    ]
   },
   {
@@ -102,6 +123,40 @@
     "Pensate a chi vi accompagna sempre.",
     "Il leone alato: carta 74."
    ]
+  },
+  {
+   "done": [
+    7,
+    9
+   ],
+   "t": "La Piazzetta",
+   "h": [
+    "Nel disegno della Piazzetta ci sono due numeri nascosti.",
+    "Uno è su una statua di bronzo, l'altro su una pietra lunga.",
+    "Carte 7 e 9."
+   ]
+  },
+  {
+   "done": [
+    16
+   ],
+   "t": "Il leone sulla colonna",
+   "h": [
+    "Che cosa manca in cima alla colonna ancora a terra?",
+    "Un oggetto rosso e uno blu: il leone e la colonna.",
+    "Leone (7) + colonna (9) = carta 16."
+   ]
+  },
+  {
+   "done": [
+    54
+   ],
+   "t": "La basilica",
+   "h": [
+    "Contate le cupole e i cavalli di bronzo, non i portali.",
+    "Prima cifra: cupole; seconda cifra: cavalli.",
+    "5 cupole e 4 cavalli: carta 54."
+   ]
   }
  ],
  "test_path": [
@@ -113,12 +168,170 @@
   5,
   8,
   "C5+8",
+  17,
+  36,
   23,
   34,
   40,
   "C12+40",
   60,
   61,
-  74
- ]
+  74,
+  70,
+  7,
+  9,
+  "C7+9",
+  80,
+  54
+ ],
+ "title_over": {
+  "74": "IL LEONE ALATO"
+ },
+ "new_cards": "ep5a_new.json",
+ "add": {
+  "17": {
+   "typ": "ENIGMA",
+   "title": "IL FARO"
+  },
+  "36": {
+   "typ": "RISPOSTA",
+   "title": "GIUSTO!"
+  },
+  "70": {
+   "typ": "LUOGO",
+   "title": "LA PIAZZETTA"
+  },
+  "7": {
+   "typ": "OGGETTO ROSSO",
+   "title": "IL LEONE DI BRONZO"
+  },
+  "9": {
+   "typ": "OGGETTO BLU",
+   "title": "LA COLONNA DI GRANITO"
+  },
+  "16": {
+   "typ": "COMBINAZIONE",
+   "title": "IL LEONE SULLA COLONNA"
+  },
+  "80": {
+   "typ": "ENIGMA",
+   "title": "LA BASILICA DI SAN MARCO"
+  },
+  "54": {
+   "typ": "RISPOSTA",
+   "title": "VITTORIA!"
+  }
+ },
+ "clone": {
+  "39": [
+   31,
+   "SBAGLIATO",
+   "TROPPE NAVI",
+   "-",
+   "Nove navi? Avete contato anche quelle ormeggiate, con la vela ammainata: salpano solo quelle con la vela spiegata. Perdete 1 piuma e riprovate."
+  ],
+  "26": [
+   37,
+   "SBAGLIATO",
+   "TROPPO POCHE",
+   "-",
+   "Solo due parti? Guardate meglio la torre: le parti sovrapposte sono di più. Perdete 1 piuma e riprovate."
+  ],
+  "55": [
+   71,
+   "SBAGLIATO",
+   "SONO I PORTALI!",
+   "-",
+   "Cinque cavalli? Avete contato i portali della facciata, non i cavalli di bronzo. Perdete 1 piuma e riprovate."
+  ],
+  "44": [
+   77,
+   "SBAGLIATO",
+   "UNA CUPOLA IN MENO",
+   "-",
+   "Quattro cupole? Una vi è sfuggita: ricontatele tutte. Perdete 1 piuma e riprovate."
+  ]
+ },
+ "rules": {
+  "req": {
+   "17": [
+    13
+   ],
+   "36": [
+    17
+   ],
+   "39": [
+    17
+   ],
+   "26": [
+    17
+   ],
+   "23": [
+    36
+   ],
+   "70": [
+    74
+   ],
+   "7": [
+    70
+   ],
+   "9": [
+    70
+   ],
+   "16": [
+    7,
+    9
+   ],
+   "80": [
+    16
+   ],
+   "54": [
+    80
+   ],
+   "55": [
+    80
+   ],
+   "44": [
+    80
+   ]
+  },
+  "next": {
+   "13": [
+    17
+   ],
+   "36": [
+    23
+   ],
+   "74": [
+    70
+   ],
+   "70": [
+    7,
+    9
+   ],
+   "16": [
+    80
+   ]
+  },
+  "disc": {
+   "36": [
+    17
+   ],
+   "16": [
+    7,
+    9,
+    70
+   ],
+   "54": [
+    80
+   ]
+  }
+ },
+ "wrong_add": [
+  39,
+  26,
+  55,
+  44
+ ],
+ "final": 54
 }

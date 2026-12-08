@@ -14,6 +14,8 @@
 
 - Prova Lepanto più complessa (ep9a): dopo le catene enigma «Lo schieramento» (40, risposta 52), trappole 62 e 56, bussola 9 + galea 22 = 31 finale «In salvo!». Carte nuove in episodi/ep9a_new.json (disegnate in ep9a_work/). Da far provare a Stanislao prima di fare le altre.
 
+- 8/12/2026: tutte le puntate Adulti allungate e più difficili (circa 100 carte nuove: enigmi, trappole, combinazioni, nuovi finali; ep1a invariata). Speciali ora a1a/a2a/a3a. Stelle di complessità ritarate. Disegni delle carte nuove provvisori: elenco in /mnt/project-files/leoni/carte_nuove_da_ridisegnare.md per il thread immagini. Non ancora pubblicato.
+
 ## In pausa / da decidere
 - Attività programmata «Gara del mese – Leoni di Laguna» (il 26 di ogni mese alle 21:17): **in pausa dal 10/11/2026** per scelta di Stanislao; la gara di dicembre non è uscita. Riattivarla solo se lo chiede. Il 7/12 il suo prompt è stato aggiornato per usare questo repo (tools/prepara.sh, agente leoni-gara, verifica e pubblica).
 - Grafica Adulti «alla Canaletto»: fatta una prova su 4 carte (cornice avorio/oro, caratteri Cormorant/EB Garamond). I file della prova non sono stati salvati: da rifare se Stanislao decide di procedere. Alternative discusse: immagini AI (ArtCraft, Pippit, Canva) con i numeri sovrapposti dal codice.

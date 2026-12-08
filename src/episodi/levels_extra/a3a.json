@@ -1,0 +1,300 @@
+{
+ "base": "a3",
+ "level": "a",
+ "title": "La peste e il Redentore",
+ "place": "Venezia, 1576–1577",
+ "intro": "Tra il 1575 e il 1577 la peste uccide a Venezia circa 50.000 persone, un terzo degli abitanti. La città si difende con i lazzaretti e la quarantena, e il Senato fa un voto: una nuova chiesa, se l'epidemia finirà. Dopo la festa, però, Becco ha ancora una sorpresa: la data della chiesa e una chiave sparita.",
+ "text": {
+  "18": "Domenica 18 luglio 2027! Il sabato sera i Veneziani cenano in barca e guardano i fuochi sul bacino di San Marco, come da più di quattro secoli. Becco brontola: «Almeno qui si mangia bene.» Poi Leo guarda la chiesa e si ferma: Becco ha nascosto qualcosa nel suo cantiere antico. Prendete la carta **60**."
+ },
+ "title_over": {
+  "18": "LA FESTA"
+ },
+ "tess": {
+  "2": "lazzaretti",
+  "11": "quarantena",
+  "30": "voto",
+  "40": "palladio",
+  "32": "festa",
+  "18": "oggi",
+  "60": "cantiere"
+ },
+ "tessere": {
+  "lazzaretti": [
+   "I lazzaretti",
+   "Venezia fu tra le prime città al mondo a creare ospedali stabili per le epidemie: il Lazzaretto Vecchio nel 1423 per curare i malati, il Lazzaretto Nuovo nel 1468 per isolare persone e merci sospette. Durante la peste del 1575–77 il Lazzaretto Vecchio arrivò a ospitare migliaia di malati."
+  ],
+  "quarantena": [
+   "La quarantena",
+   "Chi arrivava da luoghi sospetti restava isolato per quaranta giorni: da «quaranta» viene la parola quarantena. Le merci, soprattutto stoffe e pelli, venivano aperte e messe all'aria nel Tezon Grande del Lazzaretto Nuovo."
+  ],
+  "voto": [
+   "La peste del 1575–1577",
+   "L'epidemia uccise a Venezia tra 50.000 e 60.000 persone, circa un terzo della popolazione. Nel 1576 il Senato fece voto di costruire una chiesa dedicata al Redentore se la peste fosse finita."
+  ],
+  "palladio": [
+   "La chiesa di Palladio",
+   "La chiesa del Redentore, sull'isola della Giudecca, fu progettata da Andrea Palladio e iniziata nel 1577. Palladio morì nel 1580 e i lavori furono completati da Antonio da Ponte, lo stesso del ponte di Rialto, rispettando il progetto."
+  ],
+  "festa": [
+   "Il ponte votivo",
+   "Per la festa del Redentore si costruisce un ponte di barche (oggi su pontoni) lungo circa 330 metri tra le Zattere e la Giudecca, così che la processione possa raggiungere la chiesa a piedi."
+  ],
+  "oggi": [
+   "La festa del Redentore oggi",
+   "La festa si celebra la terza domenica di luglio. Il sabato sera migliaia di Veneziani cenano in barca nel bacino di San Marco e guardano i fuochi d'artificio; la domenica si attraversa il ponte votivo per la messa al Redentore."
+  ],
+  "cantiere": [
+   "Il cantiere del Redentore",
+   "La prima pietra della chiesa fu posata il 3 maggio 1577, a pochi mesi dalla fine dell'epidemia; la chiesa fu terminata e consacrata nel 1592. Era il segno di un voto mantenuto: il Senato l'aveva promesso nel settembre 1576, in piena peste."
+  ]
+ },
+ "new_cards": "a3a_new.json",
+ "clone": {},
+ "add": {
+  "60": {
+   "typ": "LUOGO",
+   "title": "IL CANTIERE DEL REDENTORE"
+  },
+  "28": {
+   "typ": "OGGETTO ROSSO",
+   "title": "IL COMPASSO"
+  },
+  "34": {
+   "typ": "OGGETTO BLU",
+   "title": "IL BLOCCO DI PIETRA"
+  },
+  "62": {
+   "typ": "COMBINAZIONE",
+   "title": "LA TARGA"
+  },
+  "70": {
+   "typ": "ENIGMA",
+   "title": "LA DATA IN PIETRA"
+  },
+  "16": {
+   "typ": "RISPOSTA",
+   "title": "GIUSTO!"
+  },
+  "80": {
+   "typ": "ENIGMA",
+   "title": "LE LANTERNE"
+  },
+  "27": {
+   "typ": "RISPOSTA",
+   "title": "VITTORIA!"
+  },
+  "17": {
+   "typ": "SBAGLIATO",
+   "title": "SBAGLIATO!"
+  },
+  "26": {
+   "typ": "SBAGLIATO",
+   "title": "SBAGLIATO!"
+  },
+  "35": {
+   "typ": "SBAGLIATO",
+   "title": "SBAGLIATO!"
+  }
+ },
+ "rules": {
+  "req": {
+   "60": [
+    18
+   ],
+   "28": [
+    60
+   ],
+   "34": [
+    60
+   ],
+   "62": [
+    28,
+    34
+   ],
+   "70": [
+    62
+   ],
+   "17": [
+    70
+   ],
+   "16": [
+    70
+   ],
+   "80": [
+    16
+   ],
+   "26": [
+    80
+   ],
+   "35": [
+    80
+   ],
+   "27": [
+    80
+   ]
+  },
+  "next": {
+   "18": [
+    60
+   ],
+   "62": [
+    70
+   ],
+   "16": [
+    80
+   ]
+  },
+  "disc": {
+   "62": [
+    28,
+    34,
+    60
+   ],
+   "16": [
+    70,
+    62
+   ],
+   "27": [
+    80,
+    16
+   ]
+  }
+ },
+ "wrong_add": [
+  17,
+  26,
+  35
+ ],
+ "final": 27,
+ "hints": [
+  {
+   "done": [
+    5,
+    8
+   ],
+   "t": "Il Lazzaretto Nuovo",
+   "h": [
+    "Nel disegno ci sono due numeri nascosti.",
+    "Uno è sul marinaio, l'altro su Becco sul tetto.",
+    "Carte 5 e 8."
+   ]
+  },
+  {
+   "done": [
+    14
+   ],
+   "t": "Quaranta giorni",
+   "h": [
+    "Dal 6 al 31 maggio, contando entrambi, sono 26 giorni.",
+    "Mancano 40 − 26 = 14 giorni, tutti a giugno.",
+    "Il 14 giugno: carta 14."
+   ]
+  },
+  {
+   "done": [
+    20
+   ],
+   "t": "Becco sul Tezon",
+   "h": [
+    "Prima aiutate il marinaio (carta 7).",
+    "Poi combinate il panino con Becco.",
+    "Panino (12) + Becco (8) = carta 20."
+   ]
+  },
+  {
+   "done": [
+    32
+   ],
+   "t": "Attraversare il canale",
+   "h": [
+    "Nel disegno della Giudecca (carta 40) ci sono due numeri nascosti.",
+    "Combinate le barche con il canale.",
+    "Barche (23) + canale (9) = carta 32."
+   ]
+  },
+  {
+   "done": [
+    18
+   ],
+   "t": "La terza domenica",
+   "h": [
+    "Nel luglio 2027 il primo giorno è un giovedì.",
+    "Le domeniche sono il 4, l'11 e il 18.",
+    "La terza è il 18: carta 18."
+   ]
+  },
+  {
+   "done": [
+    28,
+    34
+   ],
+   "t": "Il cantiere",
+   "h": [
+    "Nel disegno del cantiere ci sono due numeri nascosti.",
+    "Uno è su un tavolino, l'altro su un blocco.",
+    "Carte 28 e 34."
+   ]
+  },
+  {
+   "done": [
+    62
+   ],
+   "t": "La targa",
+   "h": [
+    "Un oggetto rosso e un oggetto blu: strumento e materiale.",
+    "Il compasso serve per tracciare, la pietra per scolpire.",
+    "Compasso (28) + blocco (34) = carta 62."
+   ]
+  },
+  {
+   "done": [
+    16
+   ],
+   "t": "La data in pietra",
+   "h": [
+    "Le lettere della targa sono numeri romani: M, D, C, L, X, V, I.",
+    "MDLXXVI è 1576, MDXCII è 1592.",
+    "1592 − 1576 = 16: carta 16."
+   ]
+  },
+  {
+   "done": [
+    27
+   ],
+   "t": "Le lanterne",
+   "h": [
+    "Le barche sono in due file e non tutte hanno lo stesso numero di lanterne.",
+    "Davanti 4 barche, dietro 3: contate le lanterne di una barca per fila.",
+    "4 × 3 + 3 × 5 = 27: carta 27."
+   ]
+  }
+ ],
+ "test_path": [
+  2,
+  3,
+  4,
+  11,
+  12,
+  5,
+  8,
+  7,
+  14,
+  "C12+8",
+  30,
+  40,
+  23,
+  9,
+  "C23+9",
+  50,
+  18,
+  60,
+  28,
+  34,
+  "C28+34",
+  70,
+  16,
+  80,
+  27
+ ]
+}

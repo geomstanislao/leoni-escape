@@ -1,0 +1,293 @@
+{
+ "base": "a2",
+ "level": "a",
+ "title": "Il ponte di Rialto",
+ "place": "Rialto, dal 1181 al 1591",
+ "intro": "Rialto è il cuore commerciale di Venezia, e il suo ponte ha una storia lunga quattro secoli: barche, legno, un incendio, un crollo e infine la pietra. Il Senato deve scegliere il progetto definitivo, ma Becco ha rubato il disegno vincente. Ma per un ponte di pietra non basta il disegno: bisogna anche capire come farlo stare in piedi sull'acqua.",
+ "text": {
+  "263": "1854 − 1591 = 263 anni! Ma il Senato vuole essere sicuro che un ponte di pietra così pesante regga sul fondo della laguna. Antonio da Ponte vi porta al cantiere: prendete la carta **60**."
+ },
+ "title_over": {
+  "263": "GIUSTO!"
+ },
+ "tess": {
+  "2": "mercato",
+  "11": "storia",
+  "41": "pietra",
+  "263": "unico",
+  "6": "pali"
+ },
+ "tessere": {
+  "mercato": [
+   "Il mercato di Rialto",
+   "Rialto era il centro degli affari della Repubblica: banchi dei cambiavalute, assicuratori, mercanti di spezie, sete e stoffe. Accanto sorgeva il Fondaco dei Tedeschi, dove i mercanti tedeschi abitavano e vendevano sotto il controllo dello Stato."
+  ],
+  "storia": [
+   "Quattro ponti prima della pietra",
+   "Nel 1181 il Canal Grande si attraversava su un ponte di barche. Dal 1255 ci fu un ponte di legno con la parte centrale mobile. Nel 1310 fu incendiato dai congiurati di Bajamonte Tiepolo in fuga; nel 1444 crollò sotto la folla che guardava un corteo di barche."
+  ],
+  "pietra": [
+   "Antonio da Ponte",
+   "Tra molti progetti, anche di Sansovino, Palladio e Vignola, il Senato scelse quello di Antonio da Ponte: un solo arco di pietra, costruito tra il 1588 e il 1591. Vincenzo Scamozzi predisse che sarebbe crollato; è in piedi da oltre quattro secoli."
+  ],
+  "unico": [
+   "L'unico ponte",
+   "Fino al 1854, quando fu costruito il ponte dell'Accademia, Rialto fu l'unico ponte sul Canal Grande. Per passare da una riva all'altra, altrimenti, si usavano i «traghetti» con le gondole, che esistono ancora oggi."
+  ],
+  "pali": [
+   "I pali sotto il ponte",
+   "Venezia sorge su fango e acqua: il ponte di pietra non poggia sul terreno, ma su pali di legno piantati nel fondo. Secondo le fonti sono circa 6.000 sotto ciascuna spalla. Il ponte di legno precedente era crollato nel 1444 e di nuovo nel 1524."
+  ]
+ },
+ "hints": [
+  {
+   "done": [
+    5,
+    8
+   ],
+   "t": "Il ponte di legno",
+   "h": [
+    "Nel disegno ci sono due numeri nascosti.",
+    "Uno è sul bottegaio, l'altro sulla parte centrale alzata.",
+    "Carte 5 e 8."
+   ]
+  },
+  {
+   "done": [
+    261
+   ],
+   "t": "I tre quadri",
+   "h": [
+    "Leggete il taccuino di Sofia (carta 11).",
+    "Prima la parte mobile (1255), poi l'incendio (1310), poi il crollo (1444).",
+    "Cifre 2, 6, 1: carta 261."
+   ]
+  },
+  {
+   "done": [
+    26
+   ],
+   "t": "Becco sul Fondaco",
+   "h": [
+    "Nel disegno della carta 261 c'è un numero nascosto.",
+    "Combinate il panino con Becco.",
+    "Panino (12) + Becco (14) = carta 26."
+   ]
+  },
+  {
+   "done": [
+    41
+   ],
+   "t": "Il progetto",
+   "h": [
+    "Il nuovo ponte deve sostituire una parte del vecchio.",
+    "Combinate il progetto con la parte mobile.",
+    "Progetto (33) + parte mobile (8) = carta 41."
+   ]
+  },
+  {
+   "done": [
+    263
+   ],
+   "t": "L'unico ponte",
+   "h": [
+    "Dal 1591 al 1854.",
+    "Fate 1854 meno 1591.",
+    "263: carta 263."
+   ]
+  },
+  {
+   "done": [
+    17,
+    21
+   ],
+   "t": "Il cantiere",
+   "h": [
+    "Nel disegno ci sono due numeri nascosti.",
+    "Uno è su un mucchio di tronchi, l'altro su una tavola con un disegno.",
+    "Carte 17 e 21."
+   ]
+  },
+  {
+   "done": [
+    6
+   ],
+   "t": "Le fondamenta",
+   "h": [
+    "Contate solo i pali piantati sotto la pietra, non quelli per ormeggiare le barche.",
+    "Ogni palo disegnato vale mille pali veri; le due spalle ne hanno lo stesso numero.",
+    "Sei pali sotto una spalla: carta 6."
+   ]
+  },
+  {
+   "done": [
+    18
+   ],
+   "t": "Il maglio",
+   "h": [
+    "Nel disegno della carta 6 c'è un numero nascosto.",
+    "Si trova sul tronco pesante appeso alle corde.",
+    "Carta 18."
+   ]
+  },
+  {
+   "done": [
+    35
+   ],
+   "t": "Pali nel fango",
+   "h": [
+    "Il palo è un oggetto rosso, il maglio un oggetto blu.",
+    "Combinateli: il maglio serve a piantare il palo.",
+    "Palo (17) + maglio (18) = carta 35."
+   ]
+  },
+  {
+   "done": [
+    23
+   ],
+   "t": "Botteghe e passaggi",
+   "h": [
+    "Nella pianta, i tetti rossi sono le botteghe; le strisce libere sono i passaggi per i pedoni.",
+    "Le file di botteghe sono due; i passaggi, compresi quelli lungo le balaustre, sono tre.",
+    "Cifre 2 e 3: carta 23."
+   ]
+  }
+ ],
+ "test_path": [
+  1,
+  2,
+  3,
+  4,
+  11,
+  12,
+  5,
+  7,
+  261,
+  8,
+  14,
+  "C12+14",
+  33,
+  "C33+8",
+  50,
+  263,
+  60,
+  17,
+  21,
+  6,
+  18,
+  "C17+18",
+  70,
+  23
+ ],
+ "final": 23,
+ "clone": {
+  "32": [
+   14,
+   "SBAGLIATO",
+   "TUTTO AL CONTRARIO!",
+   "-",
+   "«Ah ah, avete scambiato le cifre!» Becco se la ride. La prima cifra conta le file di botteghe, la seconda i passaggi. Perdete 1 piuma e riprovate."
+  ],
+  "22": [
+   14,
+   "SBAGLIATO",
+   "CONTATE MEGLIO!",
+   "-",
+   "«Due passaggi? Ne avete dimenticato uno!» Becco si diverte. Oltre al passaggio in mezzo, guardate anche i lati lungo le balaustre. Perdete 1 piuma e riprovate."
+  ]
+ },
+ "new_cards": "a2a_new.json",
+ "add": {
+  "60": {
+   "typ": "LUOGO",
+   "title": "IL CANTIERE"
+  },
+  "21": {
+   "typ": "ENIGMA",
+   "title": "LE FONDAMENTA"
+  },
+  "6": {
+   "typ": "RISPOSTA",
+   "title": "GIUSTO!"
+  },
+  "17": {
+   "typ": "OGGETTO ROSSO",
+   "title": "IL PALO DI LEGNO"
+  },
+  "18": {
+   "typ": "OGGETTO BLU",
+   "title": "IL MAGLIO"
+  },
+  "35": {
+   "typ": "COMBINAZIONE",
+   "title": "PALI NEL FANGO"
+  },
+  "70": {
+   "typ": "ENIGMA",
+   "title": "BOTTEGHE E PASSAGGI"
+  },
+  "23": {
+   "typ": "RISPOSTA",
+   "title": "VITTORIA!"
+  }
+ },
+ "rules": {
+  "req": {
+   "60": [
+    263
+   ],
+   "17": [
+    60
+   ],
+   "21": [
+    60
+   ],
+   "6": [
+    21
+   ],
+   "18": [
+    6
+   ],
+   "35": [
+    17,
+    18
+   ],
+   "70": [
+    35
+   ],
+   "23": [
+    70
+   ],
+   "32": [
+    70
+   ],
+   "22": [
+    70
+   ]
+  },
+  "next": {
+   "263": [
+    60
+   ],
+   "35": [
+    70
+   ]
+  },
+  "disc": {
+   "6": [
+    21
+   ],
+   "35": [
+    17,
+    18
+   ],
+   "23": [
+    70
+   ]
+  }
+ },
+ "wrong_add": [
+  32,
+  22
+ ]
+}

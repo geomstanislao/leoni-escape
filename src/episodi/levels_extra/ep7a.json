@@ -3,7 +3,7 @@
  "level": "a",
  "title": "Lo sposalizio del mare",
  "place": "Venezia, festa della Sensa, 1730 circa",
- "intro": "Ogni anno, nel giorno dell'Ascensione, la Serenissima rinnova il suo legame con il mare: il doge sale sul Bucintoro e getta in acqua un anello d'oro. Ma l'anello è sparito… Versione con più storia vera e indizi meno espliciti.",
+ "intro": "Ogni anno, nel giorno dell'Ascensione, la Serenissima rinnova il suo legame con il mare: il doge sale sul Bucintoro e getta in acqua un anello d'oro. Ma l'anello è sparito… e anche dopo averlo trovato la cerimonia non è ancora al sicuro. Versione più lunga, con più storia vera e indizi meno espliciti.",
  "text": {
   "1": "Venezia, verso il 1730. È il giorno dell'Ascensione, la «Sensa»: dal 1000 la Repubblica festeggia il suo dominio sul mare. Il doge salirà sul Bucintoro, la galea di Stato, per gettare l'anello d'oro. Ma Becco l'ha rubato! Prendete le carte **2**, **3** e **4**.",
   "2": "Il bacino di San Marco durante la Sensa: il Bucintoro, lungo circa 35 metri, è circondato da gondole, barche e bissone. Per due settimane, in piazza, si tiene anche la grande fiera. Guardate bene il disegno!",
@@ -14,14 +14,15 @@
   "6": "Esatto: sei, uno per sestiere. Il gondoliere vi porta verso San Marco. Sulla riva c'è un forno che profuma di biscotti: prendete la carta **20**.",
   "20": "I baicoli, sottili biscotti ovali secchi: il nome ricorda un piccolo pesce dell'Adriatico. Si conservavano a lungo e per questo i marinai li imbarcavano nei viaggi.",
   "8": "«Questo anello è mio! Brilla come un pesce d'oro!» Becco non lo molla… a meno che il suo stomaco non prenda il sopravvento.",
-  "30": "Leo ride: «Il mare è sposato lo stesso!» In quale anno, il giorno dell'Ascensione, il doge Pietro II Orseolo partì con la flotta per la Dalmazia, dando origine alla festa? Scrivetelo in cifre: è la carta da prendere.",
-  "1000": "Anno 1000. Da allora, per quasi otto secoli, il doge ha «sposato» il mare. Becco brontola: «Almeno i baicoli erano buoni.»"
+  "30": "Leo ride: «Almeno l'anello è finito nel mare!» In quale anno, il giorno dell'Ascensione, il doge Pietro II Orseolo partì con la flotta per la Dalmazia, dando origine alla festa? Scrivetelo in cifre: è la carta da prendere."
  },
  "tess": {
   "2": "bucintoro",
   "11": "sestieri",
   "30": "sensa",
-  "1000": "oggi"
+  "1000": "oggi",
+  "42": "remi",
+  "55": "lido"
  },
  "tessere": {
   "bucintoro": [
@@ -39,6 +40,14 @@
   "oggi": [
    "Il matrimonio con il mare",
    "Una leggenda lega l'anello al 1177, quando papa Alessandro III, dopo la pace di Venezia tra la Chiesa e l'imperatore Federico Barbarossa, ne avrebbe donato uno al doge. La cerimonia si svolse fino al 1797; oggi la Festa della Sensa è rievocata ogni anno con corteo di barche."
+  ],
+  "remi": [
+   "I remi del Bucintoro",
+   "L'ultimo Bucintoro, del 1729, era lungo circa 35 metri e aveva 42 remi, ciascuno lungo circa 11 metri e manovrato da quattro rematori: 168 in tutto. Per farlo navigare servivano anche circa 40 marinai."
+  ],
+  "lido": [
+   "Lo sposalizio al Lido",
+   "Nel giorno dell'Ascensione il Bucintoro usciva verso il Lido, l'isola davanti alla laguna. Il patriarca saliva a bordo e benediceva, poi il doge gettava l'anello in acqua dicendo in latino «Desponsamus te, mare, in signum veri perpetuique dominii»: «Ti sposiamo, o mare, in segno di vero e perpetuo dominio». Dal 1965 la cerimonia viene rievocata ogni anno, con il sindaco nei panni del doge."
   ]
  },
  "hints": [
@@ -86,12 +95,68 @@
     "È un anno tondo: «anno mille».",
     "Scritto in cifre: 1000, carta 1000."
    ]
+  },
+  {
+   "done": [
+    16
+   ],
+   "t": "Dopo l'anno mille",
+   "h": [
+    "Cercate chi vi fa cenno dal molo.",
+    "Leggete fino in fondo la carta 1000.",
+    "Carta 16."
+   ]
+  },
+  {
+   "done": [
+    42
+   ],
+   "t": "I remi del Bucintoro",
+   "h": [
+    "Il disegno mostra un lato solo della nave.",
+    "Contate i remi e pensate all'altro lato.",
+    "21 per lato: 42 in tutto, carta 42."
+   ]
+  },
+  {
+   "done": [
+    40
+   ],
+   "t": "L'anello sul fondo",
+   "h": [
+    "Nico ha un oggetto rosso che «diventa un remo vero».",
+    "Serve una barca: l'oggetto blu appena ricevuto.",
+    "Remo di Nico (7) + sandolo (33) = carta 40."
+   ]
+  },
+  {
+   "done": [
+    9
+   ],
+   "t": "La facciata di San Marco",
+   "h": [
+    "Contate le cupole in cima e i cavalli sopra il portale centrale.",
+    "Non contate i portali.",
+    "5 cupole + 4 cavalli = 9."
+   ]
+  },
+  {
+   "done": [
+    55
+   ],
+   "t": "Verso il Lido",
+   "h": [
+    "Il doge è salito sul Bucintoro con l'anello.",
+    "Rileggete la carta 9 fino in fondo.",
+    "Carta 55."
+   ]
   }
  ],
  "test_path": [
   2,
   3,
   4,
+  7,
   11,
   5,
   14,
@@ -100,7 +165,147 @@
   8,
   "C20+8",
   30,
-  1000
+  1000,
+  16,
+  18,
+  42,
+  33,
+  "C7+33",
+  19,
+  9,
+  55
  ],
- "final": 1000
+ "final": 55,
+ "title_over": {},
+ "clone": {
+  "21": [
+   3,
+   "SBAGLIATO",
+   "UN LATO SOLO",
+   "-",
+   "Il doge scuote la testa: «Quelli sono i remi di un lato solo… e l'altro lato?» Perdete 1 piuma e riprovate."
+  ],
+  "84": [
+   5,
+   "SBAGLIATO",
+   "TROPPO POCHI",
+   "-",
+   "«Due rematori per remo? Ma che dite! Ce ne vogliono quattro, per spingere una nave così!» ride l'arsenalotto. Perdete 1 piuma e riprovate."
+  ],
+  "10": [
+   3,
+   "SBAGLIATO",
+   "TROPPI PORTALI",
+   "-",
+   "«Avete contato anche i portali? Io vi ho chiesto le cupole e i cavalli di bronzo!» Perdete 1 piuma e riprovate."
+  ]
+ },
+ "new_cards": "ep7a_new.json",
+ "add": {
+  "16": {
+   "typ": "PERSONAGGIO",
+   "title": "L'ARSENALOTTO"
+  },
+  "18": {
+   "typ": "ENIGMA",
+   "title": "I REMI DEL BUCINTORO"
+  },
+  "42": {
+   "typ": "RISPOSTA",
+   "title": "GIUSTO!"
+  },
+  "33": {
+   "typ": "OGGETTO BLU",
+   "title": "IL SANDOLO"
+  },
+  "40": {
+   "typ": "COMBINAZIONE",
+   "title": "L'ANELLO È SALVO!"
+  },
+  "19": {
+   "typ": "ENIGMA",
+   "title": "LA FACCIATA DI SAN MARCO"
+  },
+  "9": {
+   "typ": "RISPOSTA",
+   "title": "GIUSTO!"
+  },
+  "55": {
+   "typ": "RISPOSTA",
+   "title": "LO SPOSALIZIO AL LIDO"
+  }
+ },
+ "rules": {
+  "req": {
+   "16": [
+    1000
+   ],
+   "18": [
+    16
+   ],
+   "21": [
+    18
+   ],
+   "84": [
+    18
+   ],
+   "42": [
+    18
+   ],
+   "33": [
+    42
+   ],
+   "40": [
+    7,
+    33
+   ],
+   "19": [
+    40
+   ],
+   "10": [
+    19
+   ],
+   "9": [
+    19
+   ],
+   "55": [
+    9
+   ]
+  },
+  "next": {
+   "1000": [
+    16
+   ],
+   "16": [
+    18
+   ],
+   "42": [
+    33
+   ],
+   "40": [
+    19
+   ],
+   "9": [
+    55
+   ]
+  },
+  "disc": {
+   "42": [
+    18,
+    16
+   ],
+   "40": [
+    7,
+    33
+   ],
+   "9": [
+    19
+   ]
+  }
+ },
+ "wrong_add": [
+  21,
+  84,
+  10
+ ]
 }

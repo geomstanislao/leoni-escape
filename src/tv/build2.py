@@ -118,7 +118,7 @@ eps=[ALL[k] for k in order if k in ALL]
 for _e in eps:
     _c=[k for k in _e['cards'] if str(k).isdigit()]
     _sc=len(_c)+3*sum(1 for v in _e['req'].values() if len(v)==2)+2*len(_e['wrong'])+3*sum(1 for k in _c if 'ENIGMA' in _e['cards'][k][:900])
-    _st=2 if _sc<26 else 3 if _sc<33 else 4 if _sc<46 else 5
+    _st=2 if _sc<42 else 3 if _sc<52 else 4 if _sc<65 else 5  # soglie ritarate l'8/12/2026 dopo le puntate allungate
     _e['cx']=[_st,max(20,min(60,int(5*round((10+_sc*0.5)/5))))]
 
 pool=[];PI={};spool=[];SI={}
