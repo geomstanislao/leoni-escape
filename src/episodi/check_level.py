@@ -14,9 +14,17 @@ spec={}
 for f in ('spec.json','spec2.json','spec3.json'): spec.update(json.load(open(SD+'episodi/'+f)))
 p=json.load(open(sys.argv[1]))
 b=p['base']
-if b=='ep1':
-    sys.exit('ep1 not supported here')
-E=spec[b]; cards={c['n']:dict(c) for c in E['cards']}
+if b=='ep1':  # la puntata 1 è definita in tv/build2.py (funzione ep1)
+    import re as _re
+    _src=open(SD+'tv/build2.py').read(); _f=_src[_src.index('def ep1():'):_src.index('def from_spec')]
+    _g={'json':json,'TV':SD+'tv/'}; exec(_f,_g); _e=_g['ep1']()
+    _typ=lambda n:{'r':'OGGETTO ROSSO','b':'OGGETTO BLU'}[_e['obj'][n][0]] if n in _e['obj'] else ('SBAGLIATO' if n in _e['wrong'] else 'CARTA')
+    E={'cards':[dict(n=int(k),typ=_typ(int(k)),title='',req=_e['req'].get(int(k),[]),tess=_e['tess'].get(int(k)),final=int(k)==_e['final']) for k in _e['cards'] if str(k).isdigit()],'tessere':_e['tessere']}
+    for _c in E['cards']:
+        if not _c['tess']: _c.pop('tess')
+        if not _c['final']: _c.pop('final')
+else: E=spec[b]
+cards={c['n']:dict(c) for c in E['cards']}
 D=set(p.get('drop',[]))
 for n in D: cards.pop(n,None)
 for k,v in (p.get('clone') or {}).items():
@@ -64,4 +72,9 @@ for h in p.get('hints',[]):
     if len(h['h'])!=3: err.append('hint needs 3 levels')
 for k in ('title','place','intro','level','test_path'):
     if k not in p: err.append('missing '+k)
+reds=[n for n,c in cards.items() if c['typ']=='OGGETTO ROSSO']; blues=[n for n,c in cards.items() if c['typ']=='OGGETTO BLU']
+for r in reds:
+    for bb in blues:
+        n=r+bb
+        if n in cards and n not in p.get('collision_ok',[]) and not (r in cards[n].get('req',[]) and bb in cards[n].get('req',[])): err.append('COLLISION: rosso %s + blu %s = %s, che e un\'altra carta'%(r,bb,n))
 print('OK' if not err else '\n'.join(err))

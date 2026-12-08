@@ -1,0 +1,133 @@
+{
+ "base": "ep1",
+ "level": "a",
+ "title": "Il cavallino d'oro",
+ "place": "Este, VI secolo a.C.",
+ "intro": "Nel santuario della dea Reitia, a Este, i Veneti antichi offrivano statuette e lamine di bronzo. Becco ha rubato un cavallino d'oro. Versione con più storia vera e indizi meno espliciti.",
+ "drop": [
+  43
+ ],
+ "clone": {
+  "34": [
+   43,
+   null,
+   null,
+   null,
+   "Il cavallino d'oro torna sull'altare. Per i Veneti il cavallo era simbolo di ricchezza e di prestigio: per questo lo offrivano agli dèi. Piume: 9-10 LEONI D'ORO · 6-8 D'ARGENTO · 1-5 DI BRONZO."
+  ],
+  "43": [
+   24,
+   "SBAGLIATO",
+   "SBAGLIATO!",
+   "Risposta a: L'ALTARE",
+   "Avete scritto il numero come lo scriviamo noi. Sull'altare c'è scritto di usare il verso dei Veneti! Perdete 1 piuma e riprovate."
+  ]
+ },
+ "text": {
+  "1": "Este, VI secolo a.C. Qui vivono i Veneti antichi, popolo di allevatori, artigiani del bronzo e commercianti. Dal santuario della dea Reitia è sparito un cavallino d'oro offerto in voto: l'ha rubato Becco! Prendete le carte **2**, **3** e **4**.",
+  "2": "Il santuario di Reitia, in località Baratella. Gli archeologi vi hanno trovato migliaia di offerte in bronzo: statuette, lamine, stili per scrivere. Guardate bene il disegno: i numeri nei cerchietti dorati sono carte.",
+  "3": "«Reitia protegge le nascite, la salute e la scrittura. Becco ha chiuso la mia cassa con un lucchetto di segni dell'alfabeto venetico: dentro c'è la mappa del fiume. I valori dei segni sono sulla tavoletta.»",
+  "8": "Una tavoletta alfabetica in bronzo: gli allievi del santuario vi copiavano lettere e gruppi di lettere per imparare a scrivere.",
+  "11": "Appunti di Sofia: «L'alfabeto venetico deriva da quello etrusco. Come gli Etruschi, i Veneti scrivevano spesso nel verso opposto al nostro.»",
+  "53": "«I cavalli veneti erano famosi anche in Grecia: il poeta Alcmane li lodava e Dionisio di Siracusa li comprava per le corse. Baio è nel recinto (carta **56**): macchia bianca in fronte, criniera intrecciata, ma NON coda corta.»",
+  "76": "«La chiave? Ve la do solo se indovinate! Sono di bronzo, ho righe di lettere e gruppi di lettere, e gli allievi mi copiavano per imparare a scrivere. Chi sono?» Il numero sotto la risposta giusta è la carta.",
+  "39": "Sull'altare è inciso: PRIMA I CAVALLI DI BRONZO, POI I FUOCHI ACCESI. SCRIVI COME I VENETI. Riprendete la carta 2 e contate: il numero, scritto nel verso giusto, è la carta da prendere."
+ },
+ "rules": {
+  "req": {
+   "34": [
+    39
+   ],
+   "43": [
+    39
+   ]
+  }
+ },
+ "wrong_add": [
+  43
+ ],
+ "final": 34,
+ "tess": {
+  "1": "veneti",
+  "3": "reitia",
+  "8": "alfabeto",
+  "53": "cavalli",
+  "34": "museo"
+ },
+ "tessere": {
+  "veneti": [
+   "I Veneti antichi",
+   "Tra il IX e il I secolo a.C. il Nord-Est d'Italia era abitato dai Veneti, oggi detti Paleoveneti. Este, sull'Adige, fu uno dei loro centri principali; altri erano Padova, Oderzo, Vicenza e Treviso."
+  ],
+  "reitia": [
+   "Il santuario di Reitia",
+   "Il santuario della dea Reitia, alla Baratella di Este, fu frequentato per secoli fino all'età romana. Vi sono state trovate migliaia di offerte in bronzo: statuette di cavalli, guerrieri e offerenti, lamine e stili per scrivere."
+  ],
+  "alfabeto": [
+   "L'alfabeto venetico",
+   "I Veneti adattarono l'alfabeto etrusco alla loro lingua, di famiglia indoeuropea. Le iscrizioni corrono spesso da destra a sinistra. Le tavolette alfabetiche di Este servivano per insegnare la scrittura."
+  ],
+  "cavalli": [
+   "I cavalli dei Veneti",
+   "I cavalli veneti erano celebri nel mondo greco: li cita il poeta Alcmane già nel VII secolo a.C., e lo storico Strabone racconta che Dionisio di Siracusa ne fece allevare per le corse."
+  ],
+  "museo": [
+   "Il Museo Atestino",
+   "Molti reperti del santuario di Reitia e delle necropoli di Este, comprese le tavolette alfabetiche e le situle decorate, sono esposti al Museo Nazionale Atestino di Este."
+  ]
+ },
+ "hints_replace": {
+  "L'altare (carta 39)": {
+   "done": [
+    34
+   ],
+   "t": "L'altare (carta 39)",
+   "h": [
+    "Guardate di nuovo la carta 2: cavallini di bronzo e torce accese.",
+    "4 cavallini e 3 torce fanno 43… ma va scritto come i Veneti.",
+    "Da destra a sinistra: carta 34."
+   ]
+  }
+ },
+ "hint_del": [],
+ "test_path": [
+  2,
+  3,
+  4,
+  5,
+  8,
+  7,
+  12,
+  11,
+  16,
+  9,
+  15,
+  10,
+  19,
+  22,
+  "C7+22",
+  27,
+  18,
+  "C12+18",
+  35,
+  "C15+35",
+  52,
+  53,
+  58,
+  56,
+  68,
+  14,
+  "C14+58",
+  74,
+  26,
+  76,
+  81,
+  20,
+  "C20+26",
+  39,
+  34
+ ],
+ "collision_ok": [
+  34
+ ]
+}

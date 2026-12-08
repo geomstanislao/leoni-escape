@@ -1,13 +1,11 @@
 const { chromium } = require('playwright');
 const P={
- ep1a:[2,3,4,5,8,7,12,11,16,9,15,10,19,22,'C7+22',27,18,'C12+18',35,'C15+35',52,53,58,56,68,14,'C14+58',74,26,76,81,20,'C20+26',39,34],
- ep2a:[2,3,4,7,11,12,9,22,'C12+22',6,24,5,46,18,142],
- ep3a:[2,3,4,7,11,8,'C7+8',9,26,30,40,12,31,32,41,16,'C16+12',10,'C10+40'],
  g2611:[2,3,4,11,12,7,13,20,38,16,'C16+7',40,14,'C12+14',50,1291],
  a1:[2,3,4,11,12,6,9,14,'C12+14',30,'C30+6',40,82,50,529],
  a2:[2,3,4,11,12,5,8,7,261,14,'C12+14',33,'C33+8',50,263],
  a3:[2,3,4,11,12,5,8,7,14,'C12+8',30,40,23,9,'C23+9',50,18]};
 try{Object.assign(P,JSON.parse(require('fs').readFileSync(require('path').resolve(__dirname,'..')+'/episodi/levels_paths.json')));}catch(e){}
+for(const k of Object.keys(P))if(P[k+'a']&&/^a\d$/.test(k))delete P[k];
 (async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1280,height:720}});
  const errs=[];p.on('pageerror',e=>errs.push(e.message));
  await p.goto('file://'+process.cwd()+'/download/leoni-escape-tv.html');await p.waitForTimeout(300);

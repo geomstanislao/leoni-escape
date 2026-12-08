@@ -110,7 +110,7 @@ def apply(pid,p):
     return E
 lv=[apply(k,p) for k,p in LV.items()]
 eps10=['ep%d'%i for i in range(1,11)]; sp=['a1','a2','a3']
-order=[x+'a' for x in eps10]+sp  # solo versione Adulti (Bambini e Famiglia tolte il 7/12/2026)
+order=[x+'a' for x in eps10]+[x+'a' if x+'a' in LV else x for x in sp]  # solo versione Adulti (Bambini e Famiglia tolte il 7/12/2026)
 order=[x for x in order if x in BY or x in LV]+[e['id'] for e in base if e['level']=='g']
 ALL={e['id']:e for e in base+lv}
 eps=[ALL[k] for k in order if k in ALL]

@@ -1,0 +1,54 @@
+{
+ "base": "ep3",
+ "level": "a",
+ "title": "Fuga in laguna",
+ "place": "Altino e la laguna, anno 452",
+ "intro": "Dopo la distruzione di Aquileia da parte di Attila, gli abitanti di Altino cercano rifugio nella laguna. Versione con più storia vera e indizi meno espliciti.",
+ "text": {
+  "1": "Altino, anno 452. Attila, re degli Unni, ha distrutto Aquileia, la grande città romana del Nord-Est. Gli abitanti di Altino caricano le barche e cercano rifugio tra le isole della laguna. Prendete le carte **2**, **3** e **4**.",
+  "3": "«Sulle isole saremo al sicuro: con l'acqua bassa né le navi né i cavalieri possono arrivarci. Ma chi non conosce i canali si incaglia. Molti torneranno ad Altino… e molti resteranno.»",
+  "11": "Appunti di Sofia: «I canali navigabili della laguna sono segnalati da gruppi di pali, le briccole. Fuori dai canali, a volte, l'acqua è alta una spanna.»",
+  "31": "«Facciamo il sale con l'acqua del mare.» Leo: «Tra ottant'anni Cassiodoro scriverà di voi: c'è chi può fare a meno dell'oro, ma nessuno può fare a meno del sale.» La nonna: «Capite le mie vasche (carta **32**)?»",
+  "32": "Il sale si ottiene facendo evaporare l'acqua di mare al sole, di vasca in vasca. Prima cifra: la vasca da cui si comincia. Seconda cifra: la vasca dove il sale è pronto.",
+  "50": "Bum, bum! I pali entrano nel fango fino allo strato duro, il «caranto». La casa è pronta. Su milioni di pali di legno, nei secoli, nascerà Venezia."
+ },
+ "tessere": {
+  "briccole": [
+   "Le briccole",
+   "Le briccole sono gruppi di pali che segnano i canali navigabili della laguna. Ancora oggi guidano le barche: fuori dai canali i bassifondi, le «barene» e le «velme», fanno incagliare."
+  ],
+  "pali": [
+   "Il caranto",
+   "Sotto il fango della laguna c'è uno strato compatto di argilla, il caranto. I Veneziani vi piantarono milioni di pali di legno di larice e di rovere, su cui poggiano ancora le fondazioni della città."
+  ],
+  "sale": [
+   "Il sale di Cassiodoro",
+   "Verso il 537 Cassiodoro, alto funzionario del regno dei Goti, scrisse ai «tribuni marittimi» della laguna: descriveva case simili a nidi di uccelli acquatici e la produzione del sale, più indispensabile dell'oro."
+  ],
+  "venezia": [
+   "Dalle isole alla città",
+   "Dopo le invasioni nacquero centri come Grado, Torcello ed Eraclea. A Torcello la cattedrale fu fondata nel 639; secondo la tradizione nel 697 fu eletto il primo doge."
+  ]
+ },
+ "test_path": [
+  2,
+  3,
+  4,
+  7,
+  11,
+  8,
+  "C7+8",
+  9,
+  26,
+  30,
+  40,
+  12,
+  31,
+  32,
+  41,
+  16,
+  "C16+12",
+  10,
+  "C10+40"
+ ]
+}

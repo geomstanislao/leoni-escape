@@ -57,72 +57,7 @@ def rewrap(src_html,n=None,typ=None,title=None,text=None,strip=False,H=None,keep
 # clone: new card numbers made from another card's art {new:(src, typ, title, strip, text)}
 # clone strip '-' = togli la striscia gialla.
 # new_cards: file JSON con carte nuove disegnate apposta (numero -> HTML); add: {n:{typ,title}} tipo delle carte nuove (per oggetti e controlli)
-P={}
-
-P['ep1a']=dict(base='ep1',level='a',title="Il cavallino d'oro",place="Este, VI secolo a.C.",
- intro="Nel santuario della dea Reitia, a Este, i Veneti antichi offrivano statuette e lamine di bronzo. Becco ha rubato un cavallino d'oro. Versione con più storia vera e indizi meno espliciti.",
- drop=[43],
- clone={34:(43,None,None,None,"Il cavallino d'oro torna sull'altare. Per i Veneti il cavallo era simbolo di ricchezza e di prestigio: per questo lo offrivano agli dèi. Piume: 9-10 LEONI D'ORO · 6-8 D'ARGENTO · 1-5 DI BRONZO."),
-        43:(24,'SBAGLIATO','SBAGLIATO!','Risposta a: L\'ALTARE',"Avete scritto il numero come lo scriviamo noi. Sull'altare c'è scritto di usare il verso dei Veneti! Perdete 1 piuma e riprovate.")},
- text={
-  1:"Este, VI secolo a.C. Qui vivono i Veneti antichi, popolo di allevatori, artigiani del bronzo e commercianti. Dal santuario della dea Reitia è sparito un cavallino d'oro offerto in voto: l'ha rubato Becco! Prendete le carte **2**, **3** e **4**.",
-  2:"Il santuario di Reitia, in località Baratella. Gli archeologi vi hanno trovato migliaia di offerte in bronzo: statuette, lamine, stili per scrivere. Guardate bene il disegno: i numeri nei cerchietti dorati sono carte.",
-  3:"«Reitia protegge le nascite, la salute e la scrittura. Becco ha chiuso la mia cassa con un lucchetto di segni dell'alfabeto venetico: dentro c'è la mappa del fiume. I valori dei segni sono sulla tavoletta.»",
-  8:"Una tavoletta alfabetica in bronzo: gli allievi del santuario vi copiavano lettere e gruppi di lettere per imparare a scrivere.",
-  11:"Appunti di Sofia: «L'alfabeto venetico deriva da quello etrusco. Come gli Etruschi, i Veneti scrivevano spesso nel verso opposto al nostro.»",
-  53:"«I cavalli veneti erano famosi anche in Grecia: il poeta Alcmane li lodava e Dionisio di Siracusa li comprava per le corse. Baio è nel recinto (carta **56**): macchia bianca in fronte, criniera intrecciata, ma NON coda corta.»",
-  76:"«La chiave? Ve la do solo se indovinate! Sono di bronzo, ho righe di lettere e gruppi di lettere, e gli allievi mi copiavano per imparare a scrivere. Chi sono?» Il numero sotto la risposta giusta è la carta.",
-  39:"Sull'altare è inciso: PRIMA I CAVALLI DI BRONZO, POI I FUOCHI ACCESI. SCRIVI COME I VENETI. Riprendete la carta 2 e contate: il numero, scritto nel verso giusto, è la carta da prendere.",
- },
- rules=dict(req={34:[39],43:[39]}),
- wrong_add=[43], final=34,
- tess={1:'veneti',3:'reitia',8:'alfabeto',53:'cavalli',34:'museo'},
- tessere={
-  'veneti':("I Veneti antichi","Tra il IX e il I secolo a.C. il Nord-Est d'Italia era abitato dai Veneti, oggi detti Paleoveneti. Este, sull'Adige, fu uno dei loro centri principali; altri erano Padova, Oderzo, Vicenza e Treviso."),
-  'reitia':("Il santuario di Reitia","Il santuario della dea Reitia, alla Baratella di Este, fu frequentato per secoli fino all'età romana. Vi sono state trovate migliaia di offerte in bronzo: statuette di cavalli, guerrieri e offerenti, lamine e stili per scrivere."),
-  'alfabeto':("L'alfabeto venetico","I Veneti adattarono l'alfabeto etrusco alla loro lingua, di famiglia indoeuropea. Le iscrizioni corrono spesso da destra a sinistra. Le tavolette alfabetiche di Este servivano per insegnare la scrittura."),
-  'cavalli':("I cavalli dei Veneti","I cavalli veneti erano celebri nel mondo greco: li cita il poeta Alcmane già nel VII secolo a.C., e lo storico Strabone racconta che Dionisio di Siracusa ne fece allevare per le corse."),
-  'museo':("Il Museo Atestino","Molti reperti del santuario di Reitia e delle necropoli di Este, comprese le tavolette alfabetiche e le situle decorate, sono esposti al Museo Nazionale Atestino di Este."),
- },
- hints_replace={'L\'altare (carta 39)':dict(done=[34],t="L'altare (carta 39)",h=["Guardate di nuovo la carta 2: cavallini di bronzo e torce accese.","4 cavallini e 3 torce fanno 43… ma va scritto come i Veneti.","Da destra a sinistra: carta 34."])},
- hint_del=[])
-
-P['ep2a']=dict(base='ep2',level='a',title="Amici di Roma",place="Patavium, I secolo a.C.",
- intro="Patavium è una delle città più ricche dell'Italia romana. Il giovane Tito, futuro grande storico, ha perso i suoi rotoli. Versione con più storia vera e indizi meno espliciti.",
- text={
-  1:"Patavium, I secolo a.C. I Veneti sono alleati di Roma da tempo, e verso il 49 a.C. gli abitanti diventano cittadini romani. Il giovane Tito ha perso i suoi rotoli: li ha presi Becco! Prendete le carte **2**, **3** e **4**.",
-  2:"Il foro di Patavium. Il geografo greco Strabone racconta che la città era ricchissima e contava ben 500 cavalieri. Guardate bene il disegno!",
-  3:"«Mi chiamo Tito. Un giorno scriverò tutta la storia di Roma, dalla fondazione ai giorni nostri! Becco ha portato via i miei rotoli verso il fiume.»",
-  9:"«La lana di Patavium è famosa: tuniche e mantelli partono da qui fino a Roma. Becco è volato verso il porto sul fiume. Prendete il mio mulo col carretto (carta **22**)… ma si muove solo per qualcosa di buono!»",
-  11:"Appunti di Sofia: «I Romani scrivevano i numeri con le lettere I, V, X, L, C, D e M, che valgono 1, 5, 10, 50, 100, 500 e 1000.»",
-  6:"Lungo le strade i Romani posavano un miliario ogni mille passi, cioè circa un chilometro e mezzo. Quante miglia mancano al porto? Il numero è la carta da prendere.",
-  24:"XXIV = 24 miglia, circa 35 km. Ecco il porto fluviale pieno di barche e di anfore: i fiumi collegavano Patavium al mare. Becco ha nascosto i rotoli in un'anfora! Prendete la carta **5**.",
-  142:"CXLII = 142: tanti sono i libri della storia di Roma «dalla fondazione della città» che Tito Livio scrisse in più di quarant'anni. Di questi, ne sono arrivati a noi solo 35.",
- },
- tessere={
-  'patavium':("Patavium","Patavium, l'odierna Padova, era tra le città più ricche dell'Italia romana. Strabone ricorda i suoi 500 cavalieri e il commercio di tessuti di lana verso Roma."),
-  'numeri':("I numeri romani","Sette lettere: I, V, X, L, C, D, M. Si sommano da sinistra a destra, ma una lettera minore scritta prima di una maggiore si sottrae: IV = 4, XL = 40, CM = 900."),
-  'strade':("Il miglio romano","Il miglio romano era di mille passi doppi, circa 1.480 metri. I miliari, colonne di pietra lungo le vie, indicavano la distanza e spesso il nome di chi aveva costruito o restaurato la strada."),
-  'anfore':("Anfore e garum","Le anfore trasportavano olio, vino e garum, la salsa di pesce fermentato amatissima dai Romani. Sulle anfore si scrivevano spesso a pennello contenuto e provenienza."),
-  'livio':("Tito Livio","Nato a Patavium nel 59 a.C., Tito Livio scrisse gli «Ab Urbe condita libri», 142 libri di storia di Roma. Se ne conservano 35. Morì nella sua città nel 17 d.C."),
- })
-
-P['ep3a']=dict(base='ep3',level='a',title="Fuga in laguna",place="Altino e la laguna, anno 452",
- intro="Dopo la distruzione di Aquileia da parte di Attila, gli abitanti di Altino cercano rifugio nella laguna. Versione con più storia vera e indizi meno espliciti.",
- text={
-  1:"Altino, anno 452. Attila, re degli Unni, ha distrutto Aquileia, la grande città romana del Nord-Est. Gli abitanti di Altino caricano le barche e cercano rifugio tra le isole della laguna. Prendete le carte **2**, **3** e **4**.",
-  3:"«Sulle isole saremo al sicuro: con l'acqua bassa né le navi né i cavalieri possono arrivarci. Ma chi non conosce i canali si incaglia. Molti torneranno ad Altino… e molti resteranno.»",
-  11:"Appunti di Sofia: «I canali navigabili della laguna sono segnalati da gruppi di pali, le briccole. Fuori dai canali, a volte, l'acqua è alta una spanna.»",
-  31:"«Facciamo il sale con l'acqua del mare.» Leo: «Tra ottant'anni Cassiodoro scriverà di voi: c'è chi può fare a meno dell'oro, ma nessuno può fare a meno del sale.» La nonna: «Capite le mie vasche (carta **32**)?»",
-  32:"Il sale si ottiene facendo evaporare l'acqua di mare al sole, di vasca in vasca. Prima cifra: la vasca da cui si comincia. Seconda cifra: la vasca dove il sale è pronto.",
-  50:"Bum, bum! I pali entrano nel fango fino allo strato duro, il «caranto». La casa è pronta. Su milioni di pali di legno, nei secoli, nascerà Venezia.",
- },
- tessere={
-  'briccole':("Le briccole","Le briccole sono gruppi di pali che segnano i canali navigabili della laguna. Ancora oggi guidano le barche: fuori dai canali i bassifondi, le «barene» e le «velme», fanno incagliare."),
-  'pali':("Il caranto","Sotto il fango della laguna c'è uno strato compatto di argilla, il caranto. I Veneziani vi piantarono milioni di pali di legno di larice e di rovere, su cui poggiano ancora le fondazioni della città."),
-  'sale':("Il sale di Cassiodoro","Verso il 537 Cassiodoro, alto funzionario del regno dei Goti, scrisse ai «tribuni marittimi» della laguna: descriveva case simili a nidi di uccelli acquatici e la produzione del sale, più indispensabile dell'oro."),
-  'venezia':("Dalle isole alla città","Dopo le invasioni nacquero centri come Grado, Torcello ed Eraclea. A Torcello la cattedrale fu fondata nel 639; secondo la tradizione nel 697 fu eletto il primo doge."),
- })
+P={}  # le versioni Adulti stanno tutte in levels_extra/*.json
 
 import glob,os
 PATHS={}

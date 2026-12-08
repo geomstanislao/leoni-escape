@@ -1,0 +1,56 @@
+{
+ "base": "ep2",
+ "level": "a",
+ "title": "Amici di Roma",
+ "place": "Patavium, I secolo a.C.",
+ "intro": "Patavium è una delle città più ricche dell'Italia romana. Il giovane Tito, futuro grande storico, ha perso i suoi rotoli. Versione con più storia vera e indizi meno espliciti.",
+ "text": {
+  "1": "Patavium, I secolo a.C. I Veneti sono alleati di Roma da tempo, e verso il 49 a.C. gli abitanti diventano cittadini romani. Il giovane Tito ha perso i suoi rotoli: li ha presi Becco! Prendete le carte **2**, **3** e **4**.",
+  "2": "Il foro di Patavium. Il geografo greco Strabone racconta che la città era ricchissima e contava ben 500 cavalieri. Guardate bene il disegno!",
+  "3": "«Mi chiamo Tito. Un giorno scriverò tutta la storia di Roma, dalla fondazione ai giorni nostri! Becco ha portato via i miei rotoli verso il fiume.»",
+  "9": "«La lana di Patavium è famosa: tuniche e mantelli partono da qui fino a Roma. Becco è volato verso il porto sul fiume. Prendete il mio mulo col carretto (carta **22**)… ma si muove solo per qualcosa di buono!»",
+  "11": "Appunti di Sofia: «I Romani scrivevano i numeri con le lettere I, V, X, L, C, D e M, che valgono 1, 5, 10, 50, 100, 500 e 1000.»",
+  "6": "Lungo le strade i Romani posavano un miliario ogni mille passi, cioè circa un chilometro e mezzo. Quante miglia mancano al porto? Il numero è la carta da prendere.",
+  "24": "XXIV = 24 miglia, circa 35 km. Ecco il porto fluviale pieno di barche e di anfore: i fiumi collegavano Patavium al mare. Becco ha nascosto i rotoli in un'anfora! Prendete la carta **5**.",
+  "142": "CXLII = 142: tanti sono i libri della storia di Roma «dalla fondazione della città» che Tito Livio scrisse in più di quarant'anni. Di questi, ne sono arrivati a noi solo 35."
+ },
+ "tessere": {
+  "patavium": [
+   "Patavium",
+   "Patavium, l'odierna Padova, era tra le città più ricche dell'Italia romana. Strabone ricorda i suoi 500 cavalieri e il commercio di tessuti di lana verso Roma."
+  ],
+  "numeri": [
+   "I numeri romani",
+   "Sette lettere: I, V, X, L, C, D, M. Si sommano da sinistra a destra, ma una lettera minore scritta prima di una maggiore si sottrae: IV = 4, XL = 40, CM = 900."
+  ],
+  "strade": [
+   "Il miglio romano",
+   "Il miglio romano era di mille passi doppi, circa 1.480 metri. I miliari, colonne di pietra lungo le vie, indicavano la distanza e spesso il nome di chi aveva costruito o restaurato la strada."
+  ],
+  "anfore": [
+   "Anfore e garum",
+   "Le anfore trasportavano olio, vino e garum, la salsa di pesce fermentato amatissima dai Romani. Sulle anfore si scrivevano spesso a pennello contenuto e provenienza."
+  ],
+  "livio": [
+   "Tito Livio",
+   "Nato a Patavium nel 59 a.C., Tito Livio scrisse gli «Ab Urbe condita libri», 142 libri di storia di Roma. Se ne conservano 35. Morì nella sua città nel 17 d.C."
+  ]
+ },
+ "test_path": [
+  2,
+  3,
+  4,
+  7,
+  11,
+  12,
+  9,
+  22,
+  "C12+22",
+  6,
+  24,
+  5,
+  46,
+  18,
+  142
+ ]
+}
